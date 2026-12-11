@@ -1,0 +1,8692 @@
+{
+"e9dc02e3c7f7": {
+"text": "손님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d4c7ae6537d9": {
+"text": "손님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e2ca5d3556dd": {
+"text": "주문",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"93a08b402956": {
+"text": "주문",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"57b9cb08fdfa": {
+"text": "메뉴판",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"16e8a3df9639": {
+"text": "메뉴판",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e03e2f4c0d80": {
+"text": "음료",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7082b00c5173": {
+"text": "음료",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ff4caaa12cc3": {
+"text": "아메리카노",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b1e0a6bb1d92": {
+"text": "아메리카노",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dc2d37b19afd": {
+"text": "카페라테",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6881beaa1fed": {
+"text": "카페라테",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"de2074222dab": {
+"text": "바닐라라테",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8dd3f07954cd": {
+"text": "바닐라라테",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4e4215d45b78": {
+"text": "따뜻한 것. 핫",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"79c8a141db56": {
+"text": "따뜻한 것. 핫",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c095494b3f6d": {
+"text": "아이스. 차가운 것",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d47efbcb7be4": {
+"text": "아이스. 차가운 것",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4ba065e5a039": {
+"text": "매장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f20294f1fa7b": {
+"text": "매장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e8d509a61721": {
+"text": "포장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3fb0ab5cd501": {
+"text": "포장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"943f232c6f0e": {
+"text": "잔",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cd622d29aed3": {
+"text": "잔",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dd39e3642bfd": {
+"text": "개",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bebc61135775": {
+"text": "개",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"47a2691eebe8": {
+"text": "확인",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"687eb43925d3": {
+"text": "확인",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ba02415bc856": {
+"text": "잠시만",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0f976cf8b9a5": {
+"text": "잠시만",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"330c8c182770": {
+"text": "어서 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ccf336cf6293": {
+"text": "어서 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"276248ba60fc": {
+"text": "주문 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"02e183e08f2f": {
+"text": "주문 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"99aaa83bac55": {
+"text": "주문하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fb2fb3bf4fdc": {
+"text": "주문하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ca4f7ad22d80": {
+"text": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2bdcc5b8faa6": {
+"text": "따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"24fe83a2744f": {
+"text": "드시고 가세요?. 매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f60b34dd9c13": {
+"text": "드시고 가세요?. 매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b093e1dcf989": {
+"text": "포장해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"eb53eef94dcc": {
+"text": "포장해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ddecf51a8316": {
+"text": "아이스 아메리카노 한 잔 맞나요?. 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"36b991b1b994": {
+"text": "아이스 아메리카노 한 잔 맞나요?. 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b7bdca7ada09": {
+"text": "잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7a9e616726e2": {
+"text": "잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bf2b82271cd4": {
+"text": "음료는 뭐로 드시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28f0ec477f7b": {
+"text": "음료는 뭐로 드시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8d23e697537b": {
+"text": "영수증 받으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"752eae406938": {
+"text": "영수증 받으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"60e06b9a440a": {
+"text": "창가 자리에 앉으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f3efc597e624": {
+"text": "창가 자리에 앉으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b0303c18a209": {
+"text": "따뜻하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c5a30b0d7edf": {
+"text": "따뜻하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c7696b2ae635": {
+"text": "빵은 따로 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"affc07ae016b": {
+"text": "빵은 따로 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0d121ee74aa8": {
+"text": "음료 나오면 자리로 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e14544b1ad4b": {
+"text": "음료 나오면 자리로 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"48261009d630": {
+"text": "어서 오세요!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1bd4eb9895c1": {
+"text": "어서 오세요!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"15b61c1dd36b": {
+"text": "안녕하세요. 음… 아메리카노 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"b8c61773efe6": {
+"text": "안녕하세요. 음… 아메리카노 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d9c1b044d6a2": {
+"text": "네, 따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"03bfbdb2951d": {
+"text": "네, 따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0eaf34158566": {
+"text": "아이스로요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"53b86dea196a": {
+"text": "아이스로요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"77fbba988801": {
+"text": "매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e8de9762e6c8": {
+"text": "매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"79cd73d37917": {
+"text": "네, 먹고 갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9527f55fb1df": {
+"text": "네, 먹고 갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d20b1227390e": {
+"text": "아이스 아메리카노 한 잔, 매장에서 드시는 거 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4a3fdcf06048": {
+"text": "아이스 아메리카노 한 잔, 매장에서 드시는 거 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ac4b55dc2be": {
+"text": "네.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"32833228a862": {
+"text": "네.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5a470baf1546": {
+"text": "사천 원입니다. 결제 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"582a43385d01": {
+"text": "사천 원입니다. 결제 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dcda6549104e": {
+"text": "여기요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"2c6d6e2d737d": {
+"text": "여기요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"54d64ebe9974": {
+"text": "감사합니다. 잠시만 기다려 주세요. 음료 나오면 불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d91225a6cf35": {
+"text": "감사합니다. 잠시만 기다려 주세요. 음료 나오면 불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7116ed5382d8": {
+"text": "어서 오세요. 주문 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8074f4e6bbcd": {
+"text": "어서 오세요. 주문 도와드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6091ecfefb64": {
+"text": "저는 따뜻한 카페라테요. 너는?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c9db82e2a3b5": {
+"text": "저는 따뜻한 카페라테요. 너는?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"933a61aa43cb": {
+"text": "잠깐만, 아직 못 골랐어.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"4a3613bfe61b": {
+"text": "잠깐만, 아직 못 골랐어.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"0bb03a5980ed": {
+"text": "천천히 보세요. 먼저 카페라테 하나 따뜻한 걸로 받아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2b6baaf02634": {
+"text": "천천히 보세요. 먼저 카페라테 하나 따뜻한 걸로 받아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"94ac9d99903d": {
+"text": "바닐라라테도 따뜻한 거 돼요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"9972d0b9fe80": {
+"text": "바닐라라테도 따뜻한 거 돼요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"b5f7b32a55fa": {
+"text": "네, 따뜻하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c4bf3dd0468e": {
+"text": "네, 따뜻하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3b44df57f69a": {
+"text": "그럼 바닐라라테 아이스로 주세요. 아, 그리고 소금빵 두 개요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"b9e996621f0e": {
+"text": "그럼 바닐라라테 아이스로 주세요. 아, 그리고 소금빵 두 개요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"65425e50a813": {
+"text": "따뜻한 카페라테 한 잔, 아이스 바닐라라테 한 잔, 소금빵 두 개 주문하신 거 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d4745c6c0853": {
+"text": "따뜻한 카페라테 한 잔, 아이스 바닐라라테 한 잔, 소금빵 두 개 주문하신 거 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9fc8a3a5b9fb": {
+"text": "네. 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3085d019c9ff": {
+"text": "네. 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"51104246d86c": {
+"text": "포장해 드릴게요. 모두 만 칠천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"094b4c765520": {
+"text": "포장해 드릴게요. 모두 만 칠천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"076202b71c34": {
+"text": "따뜻한 라테 하나 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"6efeecfa77e5": {
+"text": "따뜻한 라테 하나 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"964211e87300": {
+"text": "아아 두 잔이요, 여기서 마실게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"8106b1506b5f": {
+"text": "아아 두 잔이요, 여기서 마실게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a044d4cb67ce": {
+"text": "바닐라라테 아이스 하나랑 버터떡 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4337dafe54d8": {
+"text": "바닐라라테 아이스 하나랑 버터떡 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b01ede8a7fc8": {
+"text": "담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"04a66c513273": {
+"text": "담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2af5c68b9997": {
+"text": "받으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c6bdbaa0670b": {
+"text": "받으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2574d596f818": {
+"text": "가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fcabc4b2859c": {
+"text": "가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bfc91831b06e": {
+"text": "앉으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d6dd33c0fc06": {
+"text": "앉으시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a686e0ef6382": {
+"text": "아이스 아메리카노 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7680c886b5b0": {
+"text": "아이스 아메리카노 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b57cc1fdb419": {
+"text": "손님, 커피 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"72dea0a5e340": {
+"text": "손님, 커피 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b6a5ec3bfc97": {
+"text": "카페라테 두 잔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"73972464e7c9": {
+"text": "카페라테 두 잔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"99099a62f618": {
+"text": "손님, 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c5bf852a2fb5": {
+"text": "손님, 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"446c8bc70be6": {
+"text": "맞나요? 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fb1172af59a3": {
+"text": "맞나요? 맞습니까?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d23ae516cf97": {
+"text": "빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c55ad381e782": {
+"text": "빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3776aaf8145c": {
+"text": "디저트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"07c3e557d0e6": {
+"text": "디저트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"026687674069": {
+"text": "소금빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ea05aff4170e": {
+"text": "소금빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"23bfa9d4961b": {
+"text": "버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9ce44e1ea92d": {
+"text": "버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b534a49f08d3": {
+"text": "휘낭시에",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ed334f4f2eb6": {
+"text": "휘낭시에",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9f0d83860a29": {
+"text": "까눌레",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"893dcbac161b": {
+"text": "까눌레",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"60a5eb2354bf": {
+"text": "에그타르트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4e0ec5188981": {
+"text": "에그타르트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7e35860703db": {
+"text": "스콘",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"619f0d865d5b": {
+"text": "스콘",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"78e143fdf02d": {
+"text": "맛",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"324c0edf6cf1": {
+"text": "맛",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cac81851ca88": {
+"text": "고소하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8b3a528019f2": {
+"text": "고소하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ac7592036efc": {
+"text": "쫀득하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8a3993676fb4": {
+"text": "쫀득하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a28031000ac4": {
+"text": "짭짤하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9852cab6425c": {
+"text": "짭짤하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d3bffeeb77fc": {
+"text": "달다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"27696034f664": {
+"text": "달다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d52bd1c4be16": {
+"text": "부드럽다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6a0d8733d630": {
+"text": "부드럽다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bbc203b7bc53": {
+"text": "바삭하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5ae39f8bcb2f": {
+"text": "바삭하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c41f741765a1": {
+"text": "인기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a5cac833fa3a": {
+"text": "인기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"eb7055ada804": {
+"text": "추천",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3bfdfced3bef": {
+"text": "추천",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5692246bca68": {
+"text": "이건 어떤 빵이에요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8aff07341625": {
+"text": "이건 어떤 빵이에요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"16525363d67b": {
+"text": "이건 ○○예요, 이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"602671f344d0": {
+"text": "이건 ○○예요, 이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e21ce424e542": {
+"text": "겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e6ce81e3684c": {
+"text": "겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d34fddc86132": {
+"text": "버터 맛이 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9d72c0c668cd": {
+"text": "버터 맛이 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bb3f1f9191ea": {
+"text": "많이 달지 않아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4e08bd853b73": {
+"text": "많이 달지 않아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5c29d5fdaca7": {
+"text": "제일 많이 나가는 메뉴예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6044c0723091": {
+"text": "제일 많이 나가는 메뉴예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2a68adf49bc2": {
+"text": "무슨 맛을 좋아하세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6c461b4593fe": {
+"text": "무슨 맛을 좋아하세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"64ffe44e09ba": {
+"text": "하나 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"787ddd32d47b": {
+"text": "하나 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3f33ee8eec7a": {
+"text": "짭짤한 빵을 좋아하시면 소금빵을 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7eaf8ef39591": {
+"text": "짭짤한 빵을 좋아하시면 소금빵을 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"adb21b0d3e54": {
+"text": "소금빵이 제일 많이 나가는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"43bfd4dd1fe9": {
+"text": "소금빵이 제일 많이 나가는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3c754ad91c0e": {
+"text": "쫀득한 거 좋아하시면 버터떡이 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a2b988cd17ba": {
+"text": "쫀득한 거 좋아하시면 버터떡이 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fdd5ba127da4": {
+"text": "덜 단 걸 찾으시면 소금빵을 추천해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9bd3518f3876": {
+"text": "덜 단 걸 찾으시면 소금빵을 추천해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5407778d3fa1": {
+"text": "이건 크림치즈가 들어 있는 소금빵이에요. 메이플피칸크림치즈 소금빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"69e034125c25": {
+"text": "이건 크림치즈가 들어 있는 소금빵이에요. 메이플피칸크림치즈 소금빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fe8cc6780b33": {
+"text": "소금빵은 겉이 바삭하고 속이 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7d5ec506a750": {
+"text": "소금빵은 겉이 바삭하고 속이 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"07c5f3e554d4": {
+"text": "버터떡은 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d31025df46e4": {
+"text": "버터떡은 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"301ef79049d6": {
+"text": "까눌레는 겉은 바삭하고 속은 쫀득해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f8e1aed1054b": {
+"text": "까눌레는 겉은 바삭하고 속은 쫀득해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cff81d5befd6": {
+"text": "이건 플레인이고, 저건 츄러스 맛이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"442e95123055": {
+"text": "이건 플레인이고, 저건 츄러스 맛이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bbacdd5a10d9": {
+"text": "저기요, 이건 어떤 빵이에요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"96026776f77c": {
+"text": "저기요, 이건 어떤 빵이에요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"58a9feb5c916": {
+"text": "이건 소금빵이에요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f6bd8785ec9f": {
+"text": "이건 소금빵이에요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ff3ff9de0684": {
+"text": "많이 짜요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"20546088df4b": {
+"text": "많이 짜요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"87df6d6c0bbf": {
+"text": "아니요, 많이 짜지 않아요. 짭짤하고 버터 맛이 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"421e2d5b4b68": {
+"text": "아니요, 많이 짜지 않아요. 짭짤하고 버터 맛이 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"19a55996516a": {
+"text": "그럼 이거 하나 주세요. 옆에 있는 건 뭐예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f513bad886ca": {
+"text": "그럼 이거 하나 주세요. 옆에 있는 건 뭐예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5d1e500b07e5": {
+"text": "버터떡이에요. 쫀득한 거 좋아하시면 하나 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5c3c6de69cb6": {
+"text": "버터떡이에요. 쫀득한 거 좋아하시면 하나 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6bb959c96286": {
+"text": "얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3afd202f842a": {
+"text": "얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"77d189f1f393": {
+"text": "하나에 이천 원이에요. 오리지널하고 초코가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d8e67ce718cc": {
+"text": "하나에 이천 원이에요. 오리지널하고 초코가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e4e9d9ba5a18": {
+"text": "초코로 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"ce02030fae91": {
+"text": "초코로 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"833f1d26fe53": {
+"text": "네, 소금빵 하나, 초코 버터떡 하나, 모두 육천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d517862515fe": {
+"text": "네, 소금빵 하나, 초코 버터떡 하나, 모두 육천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fd92c3c54fdd": {
+"text": "단 거 별로 안 좋아하는데, 뭐가 좋아요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c6d77a5bdd63": {
+"text": "단 거 별로 안 좋아하는데, 뭐가 좋아요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"8ff46120fd6b": {
+"text": "덜 단 걸 찾으시면 소금빵을 추천해 드려요. 짭짤한 맛 소금빵도 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bf55acbd206e": {
+"text": "덜 단 걸 찾으시면 소금빵을 추천해 드려요. 짭짤한 맛 소금빵도 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5c4553e4bc8d": {
+"text": "짭짤한 맛이요? 어떤 거요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"549344e5aa43": {
+"text": "짭짤한 맛이요? 어떤 거요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"ac89676acc7d": {
+"text": "명란가득 소금빵이에요. 명란이 많이 들어 있는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"52c6877867f5": {
+"text": "명란가득 소금빵이에요. 명란이 많이 들어 있는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e8143c48a6a2": {
+"text": "오, 그거 좋네요. 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e0d2459a9a0f": {
+"text": "오, 그거 좋네요. 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"523cc6d79c88": {
+"text": "육천삼백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bafee87ab1c4": {
+"text": "육천삼백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9f9a6413b492": {
+"text": "그리고 아이 줄 건데, 아이가 먹기 좋은 건 뭐예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"46a8086317d8": {
+"text": "그리고 아이 줄 건데, 아이가 먹기 좋은 건 뭐예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"96951d37d5ea": {
+"text": "달콤한 걸 찾으시면 츄러스 휘낭시에가 좋아요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fa6aed97a519": {
+"text": "달콤한 걸 찾으시면 츄러스 휘낭시에가 좋아요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"02b00c8dee6d": {
+"text": "그것도 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9c1ecb23d85e": {
+"text": "그것도 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"70d3b35b5dbe": {
+"text": "명란가득 소금빵 하나, 츄러스 휘낭시에 하나 맞나요? 모두 구천팔백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"275f12a83292": {
+"text": "명란가득 소금빵 하나, 츄러스 휘낭시에 하나 맞나요? 모두 구천팔백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"abd59760c150": {
+"text": "겉은 바삭하고 속은 부드러운 빵 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"ea91f2f91bd7": {
+"text": "겉은 바삭하고 속은 부드러운 빵 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"13d3b3909d1b": {
+"text": "너무 단 건 싫어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"10efb356ad0f": {
+"text": "너무 단 건 싫어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"7b1735b51bf6": {
+"text": "까눌레 하나랑 에그타르트 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3474a86dd489": {
+"text": "까눌레 하나랑 에그타르트 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"7ef19a861c6b": {
+"text": "쫀득한 거 뭐 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"eee33cf5805b": {
+"text": "쫀득한 거 뭐 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"015eabd6c3d4": {
+"text": "짭짤한빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a9d08ce70246": {
+"text": "짭짤한빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"59f3ba7d3c79": {
+"text": "제일 많이 메뉴 → 제일 많이 나가는 메뉴",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8c9fc5152d2a": {
+"text": "제일 많이 메뉴 → 제일 많이 나가는 메뉴",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ef66e72b513": {
+"text": "단디저트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"82990472f7df": {
+"text": "단디저트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"45134c48aa51": {
+"text": "맛있는버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"81d5c001e420": {
+"text": "맛있는버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"13bab3dad720": {
+"text": "부드러운빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7b640f362e90": {
+"text": "부드러운빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"786384627cb3": {
+"text": "맛있는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cae55cd14c18": {
+"text": "맛있는 빵이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e73c668950e0": {
+"text": "이 빵은 사천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"390f1b136fb6": {
+"text": "이 빵은 사천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2d91e9f17559": {
+"text": "단 거 싫어하세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7559d7891fe8": {
+"text": "단 거 싫어하세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7b4e79cd734e": {
+"text": "소금빵이에요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"af2a11e66558": {
+"text": "소금빵이에요. 겉은 바삭하고 속은 부드러워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"41cdf100919e": {
+"text": "소금빵이 제일 많이 나가요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0b5605426cb2": {
+"text": "소금빵이 제일 많이 나가요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"41824c9de906": {
+"text": "오리지널하고 초코가 있어요. 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"834dd244574a": {
+"text": "오리지널하고 초코가 있어요. 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2714b3205657": {
+"text": "얼마",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"278e2adb02e8": {
+"text": "얼마",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9f1dae51dd34": {
+"text": "모두. 전부",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"853a07a82060": {
+"text": "모두. 전부",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"74ec66b408e9": {
+"text": "원",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3409e2ec45d8": {
+"text": "원",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"039627dcf39f": {
+"text": "백",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8099d6c3632a": {
+"text": "백",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"19d9e3094609": {
+"text": "천",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8ad17b750a52": {
+"text": "천",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e50716b3a84c": {
+"text": "만",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"42f9fe92727a": {
+"text": "만",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f0b098eb0675": {
+"text": "하나·둘·셋·넷",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"88b83e7ad6a3": {
+"text": "하나·둘·셋·넷",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d5617c721cc9": {
+"text": "세트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9f115c93e22f": {
+"text": "세트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5aced9dc16a8": {
+"text": "결제",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1457e7d29f3d": {
+"text": "결제",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3240b196740e": {
+"text": "계산",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"17e031c4a2cf": {
+"text": "계산",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"211b73773ace": {
+"text": "카드",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"75ce8ab10459": {
+"text": "카드",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4d785cdd8a09": {
+"text": "현금",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ba3caaac3c14": {
+"text": "현금",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e3db1def31e9": {
+"text": "계좌이체",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2c5b0d00742a": {
+"text": "계좌이체",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dfa1d20f0841": {
+"text": "거스름돈",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ce8f128c065a": {
+"text": "거스름돈",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c6e47e1c655c": {
+"text": "꽂다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2177a5183e54": {
+"text": "꽂다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2fcedce65f31": {
+"text": "일시불",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3239d4a07690": {
+"text": "일시불",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"426f632b3235": {
+"text": "모두 얼마예요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f9be313aeb18": {
+"text": "모두 얼마예요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6b27db187f02": {
+"text": "모두 ○○원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"307324d28959": {
+"text": "모두 ○○원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7023ea3e395a": {
+"text": "결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2a244eaf68cd": {
+"text": "결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f6ba98e2b730": {
+"text": "카드 꽂아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"253ac5d413a2": {
+"text": "카드 꽂아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"220d34967104": {
+"text": "일시불로 해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f1fea025c0f7": {
+"text": "일시불로 해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"37441bc4035f": {
+"text": "○○원 받았습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e5bc57ca7871": {
+"text": "○○원 받았습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e5cf6c3b7b20": {
+"text": "거스름돈 ○○원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"feb3139011ad": {
+"text": "거스름돈 ○○원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7be6843b9d83": {
+"text": "카드 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"aa3b65660c4d": {
+"text": "카드 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"baa2d38b9da0": {
+"text": "아메리카노 두 잔이요? 팔천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"23c2ff82e176": {
+"text": "아메리카노 두 잔이요? 팔천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"47ccf56b7c54": {
+"text": "소금빵 세 개, 만 이천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"81aee637cb10": {
+"text": "소금빵 세 개, 만 이천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8c69a943a029": {
+"text": "샷 추가는 칠백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8defe1c3d3b3": {
+"text": "샷 추가는 칠백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8996a223da54": {
+"text": "도토리 선물세트는 한 세트에 만 칠천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0bb5497b86b6": {
+"text": "도토리 선물세트는 한 세트에 만 칠천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"24d3970f5eb0": {
+"text": "두바이초코바게트는 만 천오백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"31c1988adb3d": {
+"text": "두바이초코바게트는 만 천오백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2cffcbfb5ab6": {
+"text": "카드는 여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"930da7fecaeb": {
+"text": "카드는 여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"caa2da1e6846": {
+"text": "현금은 저한테 주시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"04ed60122579": {
+"text": "현금은 저한테 주시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"eba9eeb56edd": {
+"text": "음료는 저쪽에서 받으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6bb82df09f1c": {
+"text": "음료는 저쪽에서 받으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1117c289b0bd": {
+"text": "여기 화면에서 확인 버튼을 누르시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e8ee1741ff19": {
+"text": "여기 화면에서 확인 버튼을 누르시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c069b940bcd0": {
+"text": "카페라테 두 잔이랑 소금빵 세 개 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f364d2901e45": {
+"text": "카페라테 두 잔이랑 소금빵 세 개 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3772a4458556": {
+"text": "카페라테 두 잔, 소금빵 세 개 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0726a48db6f6": {
+"text": "카페라테 두 잔, 소금빵 세 개 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bcff30f7d4df": {
+"text": "네. 모두 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c6784b9a3613": {
+"text": "네. 모두 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9d32de2a476d": {
+"text": "모두 이만 천 원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d7cf99084e46": {
+"text": "모두 이만 천 원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9d043792858f": {
+"text": "카드요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c8ec7fb52c34": {
+"text": "카드요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"4b681d2393dd": {
+"text": "네, 카드 여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2309c2d30243": {
+"text": "네, 카드 여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"75637f0153bb": {
+"text": "이렇게요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d300b9fcbbc4": {
+"text": "이렇게요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2c4bf7a86abe": {
+"text": "네, 맞아요. 일시불로 해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d66fad363457": {
+"text": "네, 맞아요. 일시불로 해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"aed0de2a5106": {
+"text": "결제 다 됐습니다. 카드 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f2674c3b1874": {
+"text": "결제 다 됐습니다. 카드 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3f688f67e5fc": {
+"text": "감사합니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"28acb3435f35": {
+"text": "감사합니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"91700f953989": {
+"text": "아이스 아메리카노 하나, 까눌레 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"932a2c0b2a2d": {
+"text": "아이스 아메리카노 하나, 까눌레 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"ad29585af87c": {
+"text": "아이스 아메리카노 한 잔, 까눌레 두 개, 모두 만 천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7e8cd01d0684": {
+"text": "아이스 아메리카노 한 잔, 까눌레 두 개, 모두 만 천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4721a56fdcde": {
+"text": "아, 까눌레는 세 개로 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"300dd974f895": {
+"text": "아, 까눌레는 세 개로 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"7781e4a2accb": {
+"text": "네, 까눌레 세 개로 바꿔 드릴게요. 그럼 모두 만 사천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ab53bf2b4314": {
+"text": "네, 까눌레 세 개로 바꿔 드릴게요. 그럼 모두 만 사천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1436e405820b": {
+"text": "현금으로 할게요. 여기 이만 원이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bdfd66c6217f": {
+"text": "현금으로 할게요. 여기 이만 원이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"678c74e69d5b": {
+"text": "이만 원 받았습니다. 거스름돈 오천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"944236d801f8": {
+"text": "이만 원 받았습니다. 거스름돈 오천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2256bf222702": {
+"text": "혹시 계좌이체도 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"00d2772c2f9f": {
+"text": "혹시 계좌이체도 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d7340a58d132": {
+"text": "잠시만요, 확인해 보고 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8ddfd7884ea5": {
+"text": "잠시만요, 확인해 보고 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e610688ddb12": {
+"text": "네, 괜찮아요. 다음에 물어볼게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bd77ef1e7ee5": {
+"text": "네, 괜찮아요. 다음에 물어볼게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"dc048df4339f": {
+"text": "육천오백 원입니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4105cd5557df": {
+"text": "육천오백 원입니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0887386d8f5a": {
+"text": "만 칠천 원이에요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d380f1649b52": {
+"text": "만 칠천 원이에요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2509d6557be6": {
+"text": "소금빵 세 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"8b5c014d12c0": {
+"text": "소금빵 세 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a68238590581": {
+"text": "아이스 라테 두 잔, 에그타르트 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a6991dc88044": {
+"text": "아이스 라테 두 잔, 에그타르트 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6073e9cd1b58": {
+"text": "거스름돈 삼천 원입니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"972f1b61ced0": {
+"text": "거스름돈 삼천 원입니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a7dd35654143": {
+"text": "꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"381b7fd3b941": {
+"text": "꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"62c5afc68159": {
+"text": "받으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fa84746cf0b1": {
+"text": "받으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"df95a1a62ffd": {
+"text": "주시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"801182594508": {
+"text": "주시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c648211e4336": {
+"text": "누르시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b822723c13d9": {
+"text": "누르시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5519d3cde5d8": {
+"text": "모두 구천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0924a1e24192": {
+"text": "모두 구천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"13f8c292d911": {
+"text": "여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"27b41d6707e0": {
+"text": "여기에 꽂으시면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ad1937ae06ae": {
+"text": "만 원 받았습니다. 거스름돈 사천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f27cff4f153c": {
+"text": "만 원 받았습니다. 거스름돈 사천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d30ddcec2b11": {
+"text": "포인트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b2ec3474a1f5": {
+"text": "포인트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2c6c719ba5c3": {
+"text": "적립",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a629fe5cda51": {
+"text": "적립",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ccd660a64868": {
+"text": "사용",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0951d220c0d3": {
+"text": "사용",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0c11be1376fb": {
+"text": "쌓이다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"58cdfb6d3681": {
+"text": "쌓이다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"84b22b96838d": {
+"text": "남다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e5420bfe6853": {
+"text": "남다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8611da457bd7": {
+"text": "회원",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5b9c19d4c661": {
+"text": "회원",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c438098a7262": {
+"text": "전화번호",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"91dc0ba7fda7": {
+"text": "전화번호",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"321378c562c4": {
+"text": "뒷자리",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e237e730c20b": {
+"text": "뒷자리",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b77101cee90c": {
+"text": "누르다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"61b25bb237ac": {
+"text": "누르다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"09b4aa967616": {
+"text": "영수증",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ef0d543ddbb2": {
+"text": "영수증",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9591f0794372": {
+"text": "버리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"18458d5e281e": {
+"text": "버리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b1eaf5f15b3e": {
+"text": "할인",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a483632c9680": {
+"text": "할인",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"328ab966b931": {
+"text": "저녁",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1057d9e750f5": {
+"text": "저녁",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7122e7274ad1": {
+"text": "이후",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"840b0ffdf5fb": {
+"text": "이후",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a9bb2ce81d99": {
+"text": "처음",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9c7ebd1d7c94": {
+"text": "처음",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"28e0eb41b892": {
+"text": "포인트 적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c5e682e8131b": {
+"text": "포인트 적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"295d7c3d5449": {
+"text": "전화번호 눌러 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7ce1e242cc5b": {
+"text": "전화번호 눌러 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6bcab5f70b35": {
+"text": "포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"929f6bcff434": {
+"text": "포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"20b843353d2e": {
+"text": "적립됐습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"49b069023ef4": {
+"text": "적립됐습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9369f7840cf6": {
+"text": "영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e4caeeca377e": {
+"text": "영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5ae5a687e08e": {
+"text": "영수증 버려 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"785f87fc327e": {
+"text": "영수증 버려 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f97cc8b02f8b": {
+"text": "저녁 일곱 시 이후에는 빵을 할인해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"df48002ed3c2": {
+"text": "저녁 일곱 시 이후에는 빵을 할인해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c738883fac2a": {
+"text": "다음에 또 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9edcd3a28908": {
+"text": "다음에 또 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6b41fa9491ec": {
+"text": "빵은 봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e05298a828af": {
+"text": "빵은 봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7196e03af797": {
+"text": "전화번호로 찾아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f28294df551c": {
+"text": "전화번호로 찾아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"54bc34d49ca8": {
+"text": "할인 적용해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"068406e2a231": {
+"text": "할인 적용해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"83e62fa3a1fa": {
+"text": "번호를 제가 다시 한번 읽어 볼까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a3ea99ae7a4f": {
+"text": "번호를 제가 다시 한번 읽어 볼까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1a7139d20cb2": {
+"text": "일곱 시 됐는데 할인 지금 시작할까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"10f07dfbcd4a": {
+"text": "일곱 시 됐는데 할인 지금 시작할까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b2b5b8fccd00": {
+"text": "영수증 종이가 다 됐어요. 제가 바꿀까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"329d4137fff6": {
+"text": "영수증 종이가 다 됐어요. 제가 바꿀까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"52e71d858609": {
+"text": "포인트를 잘못 적립했어요. 어떻게 할까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3866c8becebc": {
+"text": "포인트를 잘못 적립했어요. 어떻게 할까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b18dc3e924f4": {
+"text": "아메리카노 한 잔, 카페라테 한 잔, 모두 팔천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"eac964de951f": {
+"text": "아메리카노 한 잔, 카페라테 한 잔, 모두 팔천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3e486eac4996": {
+"text": "네, 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bd5021605ebd": {
+"text": "네, 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"1a486922d69c": {
+"text": "여기 화면에 전화번호 눌러 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0e81fe5724c1": {
+"text": "여기 화면에 전화번호 눌러 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6896ad54d1d1": {
+"text": "됐어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"83930781aa58": {
+"text": "됐어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3707ef5c634f": {
+"text": "네, 적립됐습니다. 카드 꽂아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b09595260794": {
+"text": "네, 적립됐습니다. 카드 꽂아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0a9634743e64": {
+"text": "결제 다 됐습니다. 영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f1ad46873dd1": {
+"text": "결제 다 됐습니다. 영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a68871c1cdd3": {
+"text": "아니요, 괜찮아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d8609d87d20e": {
+"text": "아니요, 괜찮아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0afca59fca4a": {
+"text": "네, 영수증은 버려 드릴게요. 감사합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3858ecaaa586": {
+"text": "네, 영수증은 버려 드릴게요. 감사합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0f3e49d100f7": {
+"text": "이 소금빵 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"6926c83f7ee6": {
+"text": "이 소금빵 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"157aa4fe309a": {
+"text": "네, 저녁 일곱 시 이후에는 빵을 할인해 드려요. 할인된 값은 계산할 때 보여 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b7198ed2e351": {
+"text": "네, 저녁 일곱 시 이후에는 빵을 할인해 드려요. 할인된 값은 계산할 때 보여 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f2e44681987b": {
+"text": "그럼 소금빵 두 개랑 초코바게트 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d2abaa236cea": {
+"text": "그럼 소금빵 두 개랑 초코바게트 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"37d083fd915b": {
+"text": "네. 포인트 적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"74b0d48fc9a5": {
+"text": "네. 포인트 적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2d9fd705938b": {
+"text": "제가 번호 말할게요. 공일공, 일이삼사, 오육칠팔이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"251467cc6d9a": {
+"text": "제가 번호 말할게요. 공일공, 일이삼사, 오육칠팔이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0caaaec2aecf": {
+"text": "공일공, 일이삼사, 오육칠팔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ae8e84cf4005": {
+"text": "공일공, 일이삼사, 오육칠팔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b2d8b9f8238a": {
+"text": "네. 포인트 많이 쌓였어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"01795202ae7e": {
+"text": "네. 포인트 많이 쌓였어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"406018f4c9c6": {
+"text": "네, 포인트가 남아 있어요. 오늘 포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ee93baad69e4": {
+"text": "네, 포인트가 남아 있어요. 오늘 포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"43eb0b8bca8c": {
+"text": "아니요, 다음에 쓸게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4b027c9f5728": {
+"text": "아니요, 다음에 쓸게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"8fa244fbb99b": {
+"text": "네, 그럼 적립해 드릴게요. 영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"838240c4a076": {
+"text": "네, 그럼 적립해 드릴게요. 영수증 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c133b749e7a7": {
+"text": "네, 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c53ed404a011": {
+"text": "네, 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"74259e7abd38": {
+"text": "공일공, 사오육칠, 팔구공일이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0a1c07f4315f": {
+"text": "공일공, 사오육칠, 팔구공일이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"8bbe5e1b601b": {
+"text": "아니요, 영수증은 괜찮아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"acabdcf529fb": {
+"text": "아니요, 영수증은 괜찮아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5dd7448a5f51": {
+"text": "포인트 쓸게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"360f9d0a62ec": {
+"text": "포인트 쓸게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b47cbe8e8080": {
+"text": "일곱 시 넘었는데 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7697ae733463": {
+"text": "일곱 시 넘었는데 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6daf8ea436ad": {
+"text": "적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6fb3dcbfcc35": {
+"text": "적립해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e78eece3eed2": {
+"text": "버려 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"234ec644986a": {
+"text": "버려 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"569a1e98245e": {
+"text": "담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9316fe8f3171": {
+"text": "담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c5633744b5fa": {
+"text": "찾아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"839482daef7e": {
+"text": "찾아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5f24f09706ef": {
+"text": "적용해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5164e63c931d": {
+"text": "적용해 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"65983bc27878": {
+"text": "포인트 적립됐습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e39d74f7d3aa": {
+"text": "포인트 적립됐습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5918111cea5b": {
+"text": "일곱 시 이후에 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"440e91b9cbbb": {
+"text": "일곱 시 이후에 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b800424ed400": {
+"text": "손님, 포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"061e1b6778bc": {
+"text": "손님, 포인트 사용하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1b7109dbb841": {
+"text": "네, 영수증은 버려 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"53e0a2419705": {
+"text": "네, 영수증은 버려 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"31c66bcd4dd2": {
+"text": "샷",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c4b9d9010360": {
+"text": "샷",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"74714de0bf50": {
+"text": "추가",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"79b58c983d76": {
+"text": "추가",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"03af4f63c906": {
+"text": "얼음",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c0e3985e38a9": {
+"text": "얼음",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f64dc5db35b3": {
+"text": "적게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"59a7221b3014": {
+"text": "적게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"88d2fe94664c": {
+"text": "연하게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"42bafb956f59": {
+"text": "연하게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"87e60ef863bd": {
+"text": "진하게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fb255621f3d5": {
+"text": "진하게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f86697c459ae": {
+"text": "우유",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d4c9bb4dc584": {
+"text": "우유",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f6b97bb68082": {
+"text": "오트 우유",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0a390aef3895": {
+"text": "오트 우유",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f0ec94c6a2bf": {
+"text": "바꾸다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a884e8bc14fb": {
+"text": "바꾸다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"67c6c544fbc5": {
+"text": "내리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"23df393b637e": {
+"text": "내리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"df9340a0c047": {
+"text": "붓다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"55af6f1490b3": {
+"text": "붓다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c461d522e353": {
+"text": "섞다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d14f1da16b7b": {
+"text": "섞다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"16bc55bcde7f": {
+"text": "데우다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"816d6e559fc7": {
+"text": "데우다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b6fa0e130ad2": {
+"text": "부르다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c7135f94c7c1": {
+"text": "부르다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8c7f5dc900bc": {
+"text": "나오다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28d217bb1db3": {
+"text": "나오다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f235227c3986": {
+"text": "빨대",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"90778022c345": {
+"text": "빨대",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d34df64e176e": {
+"text": "조금만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c016623f2654": {
+"text": "조금만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4ebcd99d8d47": {
+"text": "샷 추가해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1428ed4b8b95": {
+"text": "샷 추가해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0cfb5d2b7362": {
+"text": "얼음 적게 넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2985ae6d89ad": {
+"text": "얼음 적게 넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4e554ffec0c6": {
+"text": "연하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2b66416adc7c": {
+"text": "연하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"24fcc3e474d2": {
+"text": "오트 우유로 바꿔 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b206b16efad3": {
+"text": "오트 우유로 바꿔 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"adde13cd9786": {
+"text": "주문하신 ○○ 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"96ad39eca82e": {
+"text": "주문하신 ○○ 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"657da76bee0f": {
+"text": "오래 기다리셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"90f26560d571": {
+"text": "오래 기다리셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"699890dea430": {
+"text": "맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e930fb67c100": {
+"text": "맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1e6b80699efb": {
+"text": "음료는 여기에서 받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"681b68d991f8": {
+"text": "음료는 여기에서 받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"def621ab9b06": {
+"text": "원하시는 얼음 양을 말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"dfcd2a632d43": {
+"text": "원하시는 얼음 양을 말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d91089ea4ed7": {
+"text": "뜨거워요. 조심해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"15c6de41d73a": {
+"text": "뜨거워요. 조심해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"94be1069ac3a": {
+"text": "주문 번호를 한 번만 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7bce53a9de5f": {
+"text": "주문 번호를 한 번만 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7767b1534b59": {
+"text": "얼음 적게 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"914ba7a0492a": {
+"text": "얼음 적게 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"24a687093b96": {
+"text": "샷 하나 추가할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e4b506729eb": {
+"text": "샷 하나 추가할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ce59880988da": {
+"text": "다 되면 바로 부를게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"426674d92b3c": {
+"text": "다 되면 바로 부를게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0e0bd5597b58": {
+"text": "잘못 만들었으면 바로 다시 만들게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4d63660839d9": {
+"text": "잘못 만들었으면 바로 다시 만들게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"330e919d3cc2": {
+"text": "다 되면 불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"56515391fe7b": {
+"text": "다 되면 불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e13ca11923a1": {
+"text": "아이스 아메리카노 하나요. 얼음 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9e79f2f5d5aa": {
+"text": "아이스 아메리카노 하나요. 얼음 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6e8d1aaba141": {
+"text": "네, 얼음 적게 넣어 드릴게요. 매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c0d98a5b701d": {
+"text": "네, 얼음 적게 넣어 드릴게요. 매장에서 드세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"08747680d0dc": {
+"text": "아니요, 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"6479321ad9bc": {
+"text": "아니요, 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"861ba7ffcd58": {
+"text": "사천 원입니다. 다 되면 불러 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a899047ecd96": {
+"text": "사천 원입니다. 다 되면 불러 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b1bb9aa14cbe": {
+"text": "아이스 아메리카노 주문하신 손님, 음료 나왔습니다!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"696b48ad353b": {
+"text": "아이스 아메리카노 주문하신 손님, 음료 나왔습니다!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8109c27e3af0": {
+"text": "저요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"519245362c97": {
+"text": "저요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e1acd206801b": {
+"text": "얼음 적게 넣었어요. 빨대 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2ba7210e6ada": {
+"text": "얼음 적게 넣었어요. 빨대 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1734c4e4cccb": {
+"text": "카페라테 두 잔이요. 하나는 샷 추가해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a296b5da7f9d": {
+"text": "카페라테 두 잔이요. 하나는 샷 추가해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a607b40a20f2": {
+"text": "네, 하나는 샷 추가해 드릴게요. 샷 추가는 칠백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"af97f00b828c": {
+"text": "네, 하나는 샷 추가해 드릴게요. 샷 추가는 칠백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9371e30cfc04": {
+"text": "저는 우유를 못 마셔요. 제 라테는 다른 우유로 돼요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"6321bfb78946": {
+"text": "저는 우유를 못 마셔요. 제 라테는 다른 우유로 돼요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"91f5626cc380": {
+"text": "네, 오트 우유로 바꿔 드릴까요? 오트라테는 오천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"44fb570eb244": {
+"text": "네, 오트 우유로 바꿔 드릴까요? 오트라테는 오천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3e9070a92fa8": {
+"text": "네, 제 것은 오트로 바꿔 주세요. 그리고 좀 연하게 해 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"81b9a2822540": {
+"text": "네, 제 것은 오트로 바꿔 주세요. 그리고 좀 연하게 해 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"e351bcda8d5c": {
+"text": "네, 연하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0f9c2c1bf862": {
+"text": "네, 연하게 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d4598fb90530": {
+"text": "샷 추가한 카페라테 한 잔, 연한 오트라테 한 잔 맞나요? 모두 만 이백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a3e51ff9fcfe": {
+"text": "샷 추가한 카페라테 한 잔, 연한 오트라테 한 잔 맞나요? 모두 만 이백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6925c544d654": {
+"text": "오래 기다리셨습니다. 카페라테하고 오트라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b150de13aff4": {
+"text": "오래 기다리셨습니다. 카페라테하고 오트라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0c303a1f23e5": {
+"text": "어느 게 오트라테예요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"364a8016a534": {
+"text": "어느 게 오트라테예요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"d964add39547": {
+"text": "이쪽이 오트라테예요. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"924ce15f0c0d": {
+"text": "이쪽이 오트라테예요. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"05fa7a9828a9": {
+"text": "얼음 좀 빼 주세요. 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f0404323739d": {
+"text": "얼음 좀 빼 주세요. 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"33dee104a97c": {
+"text": "샷 하나 더 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f54f4b33aa1c": {
+"text": "샷 하나 더 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"eb72f019d559": {
+"text": "좀 진하게 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"65796ecd75a3": {
+"text": "좀 진하게 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"20494a4dc435": {
+"text": "라테 오트로 바꿔 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"fde00c2635e7": {
+"text": "라테 오트로 바꿔 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2b86e79c8d53": {
+"text": "기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cd6ba0a8ab40": {
+"text": "기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"71bd9ceeef94": {
+"text": "받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ea1e490d831c": {
+"text": "받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"015b15271d0c": {
+"text": "말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"503e65fdbedc": {
+"text": "말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"221eab10b36d": {
+"text": "조심해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cc5cab35dfc8": {
+"text": "조심해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fb3d6ba83dd7": {
+"text": "넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6a2fb42fcc2a": {
+"text": "넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"07aa82e07369": {
+"text": "불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e1c69e18f1a5": {
+"text": "불러 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3ba8c5f488d6": {
+"text": "추가해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d17aa866ab68": {
+"text": "추가해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"87f4be0bbafa": {
+"text": "데워 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c2a81a69624c": {
+"text": "데워 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8f36bd7e75af": {
+"text": "카페라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8653f0c3f0fa": {
+"text": "카페라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b81a37c83ecf": {
+"text": "음료 이쪽에서 받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"00bd8852c5f9": {
+"text": "음료 이쪽에서 받아 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e903b4358387": {
+"text": "커피를 부어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c09b7fbe1598": {
+"text": "커피를 부어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bc0bdfe4d372": {
+"text": "주문하신 ○○ 나왔습니다!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e3e057a23ee8": {
+"text": "주문하신 ○○ 나왔습니다!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"73da25bc8af4": {
+"text": "봉투",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"86a50576a0af": {
+"text": "봉투",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"da2fb818b90c": {
+"text": "상자",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"65f1d4afd108": {
+"text": "상자",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"65ead472cc7c": {
+"text": "선물",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"86b520a955c8": {
+"text": "선물",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1edebcc3873a": {
+"text": "선물세트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"92bca9d03f12": {
+"text": "선물세트",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d19b8a2b93d7": {
+"text": "도토리",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c7f48fb31d7f": {
+"text": "도토리",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4b166edbee36": {
+"text": "정과",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6f1133481e41": {
+"text": "정과",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"da60659d4cfe": {
+"text": "포장비",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0b853e5a0b79": {
+"text": "포장비",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4144c356961c": {
+"text": "리본",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ff8f1b28bdd4": {
+"text": "리본",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cd7001dff1cc": {
+"text": "따로",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"976b601935b3": {
+"text": "따로",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bc2fea77be49": {
+"text": "같이",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f4196b322147": {
+"text": "같이",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ca2bf017e247": {
+"text": "담다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6d7dbe16f2dd": {
+"text": "담다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c0b834959b45": {
+"text": "넣다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e7bac0c62d3": {
+"text": "넣다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"64e024cd50ae": {
+"text": "예쁘게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"16d82988adef": {
+"text": "예쁘게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"28926255fb18": {
+"text": "개별 포장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"14fb7d2cf114": {
+"text": "개별 포장",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ddfe13f86e4": {
+"text": "부서지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"46faa925c6c1": {
+"text": "부서지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"489059013559": {
+"text": "들다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3ca8d1c144d6": {
+"text": "들다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"85f106e25df8": {
+"text": "봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"50ffd6132987": {
+"text": "봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9aa68d21e75d": {
+"text": "한 봉투에 같이 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f4b2b50a9297": {
+"text": "한 봉투에 같이 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"51c882b87a11": {
+"text": "따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bdab9b611df2": {
+"text": "따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"39299138090c": {
+"text": "선물하실 거예요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3d2d28d35803": {
+"text": "선물하실 거예요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"54582123b7a5": {
+"text": "선물세트는 이쪽에 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fbb4b5e9c1b7": {
+"text": "선물세트는 이쪽에 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dd23fcc28d41": {
+"text": "포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"75575aa569b7": {
+"text": "포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0de2e8faed14": {
+"text": "예쁘게 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a53c5d9aca5f": {
+"text": "예쁘게 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"62880e92944a": {
+"text": "조심해서 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d0edf9736294": {
+"text": "조심해서 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"04ced15b94a4": {
+"text": "봉투에 담거나 상자에 넣어 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e2f08dc73c7b": {
+"text": "봉투에 담거나 상자에 넣어 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"35708556bd08": {
+"text": "한 봉투에 같이 담거나 따로 담아 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8dc4d233e83e": {
+"text": "한 봉투에 같이 담거나 따로 담아 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ddf6c3feb17": {
+"text": "손님이 직접 고르시거나 제가 골라 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5d4714e45a47": {
+"text": "손님이 직접 고르시거나 제가 골라 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d26999842224": {
+"text": "선물이면 도토리 선물세트나 메이플피칸정과 선물세트가 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2b6f13078160": {
+"text": "선물이면 도토리 선물세트나 메이플피칸정과 선물세트가 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"01a658690f0e": {
+"text": "선물하시면 예쁘게 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"49c61db5e151": {
+"text": "선물하시면 예쁘게 포장해 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4438856df4ff": {
+"text": "선물 포장을 하시면 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"41caa176035e": {
+"text": "선물 포장을 하시면 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6e3459017ae7": {
+"text": "빵이 많으면 봉투 두 개에 나눠 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"af7c251b617c": {
+"text": "빵이 많으면 봉투 두 개에 나눠 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"636011944aa0": {
+"text": "봉투가 더 필요하시면 말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1e8b546b4890": {
+"text": "봉투가 더 필요하시면 말씀해 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cf64177203bd": {
+"text": "에그타르트는 같이 담으면 부서질 수 있어요. 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0e9dcc67195b": {
+"text": "에그타르트는 같이 담으면 부서질 수 있어요. 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8cef4805cb07": {
+"text": "소금빵 두 개, 에그타르트 두 개 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c3ac027661e8": {
+"text": "소금빵 두 개, 에그타르트 두 개 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b9e33ba1023b": {
+"text": "네, 봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"77486bb175d9": {
+"text": "네, 봉투에 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2d9c8e865f8c": {
+"text": "네. 에그타르트는 따로 담아 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3f89c195a7c5": {
+"text": "네. 에그타르트는 따로 담아 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"ac12946dc367": {
+"text": "네, 에그타르트는 따로 담아 드릴게요. 소금빵 두 개는 한 봉투에 같이 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6b3bd7450d1f": {
+"text": "네, 에그타르트는 따로 담아 드릴게요. 소금빵 두 개는 한 봉투에 같이 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0abcec8a196f": {
+"text": "네, 그렇게 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e325691ae737": {
+"text": "네, 그렇게 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"f573d77aa66f": {
+"text": "모두 만 칠천 원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7b615fe036c0": {
+"text": "모두 만 칠천 원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3719b819b1e8": {
+"text": "결제 다 됐습니다. 조심해서 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"310c6819df21": {
+"text": "결제 다 됐습니다. 조심해서 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4d0db648d67f": {
+"text": "여기 있습니다. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28cda31f436a": {
+"text": "여기 있습니다. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2c9cf50aa8e7": {
+"text": "선물할 건데요, 선물세트 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"6188c85d7b90": {
+"text": "선물할 건데요, 선물세트 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"692441047aef": {
+"text": "네, 선물세트는 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7aeae8ba3839": {
+"text": "네, 선물세트는 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5aa65d4a70b8": {
+"text": "둘 중에 뭐가 좋아요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"51b2ba4978a2": {
+"text": "둘 중에 뭐가 좋아요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d76ab914a2b9": {
+"text": "고소한 거 좋아하시면 메이플피칸정과 선물세트가 좋아요. 도토리 디저트를 좋아하시면 도토리 선물세트가 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"87d537e842f1": {
+"text": "고소한 거 좋아하시면 메이플피칸정과 선물세트가 좋아요. 도토리 디저트를 좋아하시면 도토리 선물세트가 좋아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4928db89a1b2": {
+"text": "그럼 메이플피칸정과 두 개, 도토리 하나 주세요. 봉투는 하나씩 따로 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f1d86a5f10d3": {
+"text": "그럼 메이플피칸정과 두 개, 도토리 하나 주세요. 봉투는 하나씩 따로 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"da998064cf8c": {
+"text": "네. 선물세트 세 개, 모두 오만 삼천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8f19a6e3f579": {
+"text": "네. 선물세트 세 개, 모두 오만 삼천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"610f2477f46a": {
+"text": "리본 같은 것도 해 줄 수 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"2fa44bc524c0": {
+"text": "리본 같은 것도 해 줄 수 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e9d4338da770": {
+"text": "그럼 하나만 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"dbee1bcda482": {
+"text": "그럼 하나만 해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c8c62f295049": {
+"text": "네, 하나만 예쁘게 포장해 드릴게요. 그럼 모두 오만 사천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ab9767238dd2": {
+"text": "네, 하나만 예쁘게 포장해 드릴게요. 그럼 모두 오만 사천오백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4387cb2ccc38": {
+"text": "네, 카드로 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"8dcf10609c8d": {
+"text": "네, 카드로 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a304fd83062c": {
+"text": "네, 하나씩 따로 담아 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8cb4dd8a5bbe": {
+"text": "네, 하나씩 따로 담아 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c3508c346216": {
+"text": "봉투 하나에 다 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3e361120eb05": {
+"text": "봉투 하나에 다 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"fc51e691a2c6": {
+"text": "도토리 선물세트 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"b12d5ab49232": {
+"text": "도토리 선물세트 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2e4fa5ff2217": {
+"text": "메이플피칸정과 세트 하나, 선물 포장해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4710a6d147b5": {
+"text": "메이플피칸정과 세트 하나, 선물 포장해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3b97bcfd1d47": {
+"text": "친구 선물이에요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7a5eb891f159": {
+"text": "친구 선물이에요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5d724b351248": {
+"text": "담거나",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"263f7713fcee": {
+"text": "담거나",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bde8731b0acd": {
+"text": "소금빵 ) 버터떡 → 소금빵( 이나 버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f2f88da2f761": {
+"text": "소금빵 ) 버터떡 → 소금빵( 이나 버터떡",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e12867b2a7d5": {
+"text": "상자 ) 봉투 → 상자( 나 봉투",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"16231c72ad9a": {
+"text": "상자 ) 봉투 → 상자( 나 봉투",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"138294884f76": {
+"text": "고르시거나",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a12e8274408a": {
+"text": "고르시거나",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"51377446f522": {
+"text": "선물 예쁘게 포장해 드릴게요. → 선물 하시면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"752386d69f18": {
+"text": "선물 예쁘게 포장해 드릴게요. → 선물 하시면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4f9a080816a1": {
+"text": "많으면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"176273f0e259": {
+"text": "많으면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cb54c74a9f87": {
+"text": "필요하시면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fce5dc68c481": {
+"text": "필요하시면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"be71509923b3": {
+"text": "들면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e7c7c40c3c53": {
+"text": "들면",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"11c84a067df2": {
+"text": "포장비가 천오백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e4c8e68c9fb8": {
+"text": "포장비가 천오백 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0014b0df0996": {
+"text": "봉투나 상자에 담아 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28d1e3b30990": {
+"text": "봉투나 상자에 담아 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2462e197fc46": {
+"text": "선물세트가 정말 예뻐요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4a1490d3783d": {
+"text": "선물세트가 정말 예뻐요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3f453e09813c": {
+"text": "예쁘게 포장해 드릴까요? 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3a190c96e424": {
+"text": "예쁘게 포장해 드릴까요? 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7d32be6ec53a": {
+"text": "선물세트는 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"480bd5be7936": {
+"text": "선물세트는 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"790ddbac516a": {
+"text": "에그타르트는 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b7d33380f218": {
+"text": "에그타르트는 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1c605cacf902": {
+"text": "배달",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2dbd087d8959": {
+"text": "배달",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b71ed7961d69": {
+"text": "배달앱",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f217e41083b9": {
+"text": "배달앱",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4dd12731c668": {
+"text": "주문 접수",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a7e5e5bcd888": {
+"text": "주문 접수",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7282e3092137": {
+"text": "라이더. 기사님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0f6bf04e4803": {
+"text": "라이더. 기사님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b3c8f749a982": {
+"text": "요청 사항",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4a086b8fb3ed": {
+"text": "요청 사항",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"633c762e0234": {
+"text": "수저",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2edc015aaefc": {
+"text": "수저",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0bf04a199d9a": {
+"text": "일회용품",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b1e1c32552a3": {
+"text": "일회용품",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d6a7f0f0b93a": {
+"text": "누락",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f80a5844c1fb": {
+"text": "누락",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b95d8c36e4ac": {
+"text": "빠지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a07b454d371c": {
+"text": "빠지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4883bb78f08f": {
+"text": "픽업",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a7c1b4a498c8": {
+"text": "픽업",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f033a05c7975": {
+"text": "도착하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bb0b3fdb2d02": {
+"text": "도착하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4be508a56810": {
+"text": "준비되다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f9709ecc3767": {
+"text": "준비되다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4b73d09aabf8": {
+"text": "준비 시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3763546b8665": {
+"text": "준비 시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9e1bccf0e703": {
+"text": "밀봉 스티커",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"553fe36dffcd": {
+"text": "밀봉 스티커",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"113910d3ee5b": {
+"text": "먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d1ce23b7e11f": {
+"text": "먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b6f06ae77cbb": {
+"text": "주문 접수했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3b0d65aed640": {
+"text": "주문 접수했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0cac40ec48e3": {
+"text": "요청 사항 확인했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f630dfd79915": {
+"text": "요청 사항 확인했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7aac9a910ba1": {
+"text": "수저랑 빨대 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f3a42b9535c8": {
+"text": "수저랑 빨대 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d3fae22cd708": {
+"text": "기사님, 먹깨비 주문 찾으러 오셨어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"98f606676162": {
+"text": "기사님, 먹깨비 주문 찾으러 오셨어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ac7891964665": {
+"text": "주문 번호 끝 네 자리 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d58d97a253a1": {
+"text": "주문 번호 끝 네 자리 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"47d373ae14cb": {
+"text": "거의 다 됐어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bbff942d9ed9": {
+"text": "거의 다 됐어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"aad85ee540e3": {
+"text": "음료가 있으니까 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"73d7316a2261": {
+"text": "음료가 있으니까 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"134c09daf21e": {
+"text": "방금 먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"24643047e9aa": {
+"text": "방금 먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fab5c1c21b2c": {
+"text": "아메리카노 두 잔 다 만들었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e6a0ae4ee0a": {
+"text": "아메리카노 두 잔 다 만들었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"addbdaf7ec97": {
+"text": "소금빵은 봉투에 따로 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0470a7499741": {
+"text": "소금빵은 봉투에 따로 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ea5b9cde7d4a": {
+"text": "기사님 오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0d17df61b6f8": {
+"text": "기사님 오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0007de27eb63": {
+"text": "주문 다 준비됐어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"470f067188c7": {
+"text": "주문 다 준비됐어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3a70489ec615": {
+"text": "음료가 뜨거우니까 조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b3db67f74acd": {
+"text": "음료가 뜨거우니까 조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3d377374c4aa": {
+"text": "음료가 있으니까 봉투를 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"205dbf39b078": {
+"text": "음료가 있으니까 봉투를 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4b11695f299d": {
+"text": "지금 주문이 많으니까 준비 시간을 넉넉하게 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f8726b5d2775": {
+"text": "지금 주문이 많으니까 준비 시간을 넉넉하게 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"897c12ed50ad": {
+"text": "주문 들어왔으니까 저는 포장 먼저 할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fa927bc0577e": {
+"text": "주문 들어왔으니까 저는 포장 먼저 할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e42b7430be9c": {
+"text": "요청 사항에 얼음 적게가 있으니까 얼음은 반만 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1cd892dd989e": {
+"text": "요청 사항에 얼음 적게가 있으니까 얼음은 반만 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8b42e069cb13": {
+"text": "사장님, 먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28065fd4c68f": {
+"text": "사장님, 먹깨비 주문 들어왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"80db6489129e": {
+"text": "뭐 들어왔어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"acf9b7220385": {
+"text": "뭐 들어왔어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3d74582dda0e": {
+"text": "아이스 아메리카노 두 잔이랑 소금빵 세 개예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4f5af86a4bb5": {
+"text": "아이스 아메리카노 두 잔이랑 소금빵 세 개예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"873268444fa3": {
+"text": "요청 사항은 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"8fb6199d1eba": {
+"text": "요청 사항은 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3e506bb7598c": {
+"text": "일회용 수저는 빼 주세요라고 왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b303e0c2b9e7": {
+"text": "일회용 수저는 빼 주세요라고 왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4e3d35558209": {
+"text": "그럼 빨대만 넣어요. 접수했어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"fe64976c7b20": {
+"text": "그럼 빨대만 넣어요. 접수했어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"91788ff2dbb0": {
+"text": "네, 방금 접수했어요. 준비 시간은 15분으로 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"435aea77e6c7": {
+"text": "네, 방금 접수했어요. 준비 시간은 15분으로 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ef29beff1c1c": {
+"text": "좋아요. 음료는 제가 만들 테니까 빵 포장해 줘요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0cdeba2b9fbe": {
+"text": "좋아요. 음료는 제가 만들 테니까 빵 포장해 줘요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5c312cc663f5": {
+"text": "네. 소금빵 세 개 봉투에 넣었어요. 밀봉 스티커도 붙였어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3870df5842a5": {
+"text": "네. 소금빵 세 개 봉투에 넣었어요. 밀봉 스티커도 붙였어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ab91e67d3098": {
+"text": "아메리카노 두 잔 나왔어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"869787e6b0f2": {
+"text": "아메리카노 두 잔 나왔어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"96c8f1ae9b9f": {
+"text": "네, 빨대 두 개 넣었어요. 주문 다 준비됐어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"af29892e4ac5": {
+"text": "네, 빨대 두 개 넣었어요. 주문 다 준비됐어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a346de9e8dc8": {
+"text": "먹깨비 픽업이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a75f59aa61eb": {
+"text": "먹깨비 픽업이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"663aa4fa1d17": {
+"text": "기사님, 먹깨비 주문 찾으러 오셨어요? 주문 번호 끝 네 자리 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"de0cca0eb87e": {
+"text": "기사님, 먹깨비 주문 찾으러 오셨어요? 주문 번호 끝 네 자리 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"281ba44814cf": {
+"text": "3, 0, 7, 2요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"5eea811a44e8": {
+"text": "3, 0, 7, 2요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e3afd89a215c": {
+"text": "네, 확인했어요. 거의 다 됐어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"714e7d9f8872": {
+"text": "네, 확인했어요. 거의 다 됐어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ef88d9b458b1": {
+"text": "다른 데도 가야 되니까 빨리 부탁해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"fe9fcab7e8b6": {
+"text": "다른 데도 가야 되니까 빨리 부탁해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"40298ac4f048": {
+"text": "네, 죄송해요. 바로 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7305194810ae": {
+"text": "네, 죄송해요. 바로 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"04165669e304": {
+"text": "어, 초코 버터떡 두 개가 빠졌어요. 지금 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"723139092bca": {
+"text": "어, 초코 버터떡 두 개가 빠졌어요. 지금 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"95be48a94d3b": {
+"text": "기사님, 여기 있습니다. 음료가 있으니까 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9500e329d5d8": {
+"text": "기사님, 여기 있습니다. 음료가 있으니까 똑바로 들어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6a63a5dc7afb": {
+"text": "네, 갑니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"54170b97c4af": {
+"text": "네, 갑니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"de09af2889ad": {
+"text": "감사합니다. 조심히 가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a60589986acb": {
+"text": "감사합니다. 조심히 가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a4705a674e5e": {
+"text": "사장님, 3072 주문 기사님 가져갔어요. 버터떡 빠질 뻔했는데 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0153aba409b2": {
+"text": "사장님, 3072 주문 기사님 가져갔어요. 버터떡 빠질 뻔했는데 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"70db77d3b676": {
+"text": "먹깨비 주문 들어왔어요. 카페라테 하나, 까눌레 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9af99179f7cd": {
+"text": "먹깨비 주문 들어왔어요. 카페라테 하나, 까눌레 두 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"1268a5bc6f50": {
+"text": "요청 사항에 수저 빼 달래요. 빨대는 넣어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"74baff632ab1": {
+"text": "요청 사항에 수저 빼 달래요. 빨대는 넣어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"280eb2bae734": {
+"text": "기사님 오셨어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"1fcebd050830": {
+"text": "기사님 오셨어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5315e7b7033f": {
+"text": "뜨거우니까 조심하세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9cf16aab100b": {
+"text": "뜨거우니까 조심하세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9b2c8a5d45a6": {
+"text": "접수했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e65f3c25f85b": {
+"text": "접수했어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5cf60c31e5e9": {
+"text": "오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"41d9f7a7c20a": {
+"text": "오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d46c7d70cfa5": {
+"text": "넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2c42f8e9a9af": {
+"text": "넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f7fd34967ca7": {
+"text": "뜨거우니까조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c9bfc39c3f1d": {
+"text": "뜨거우니까조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c905553962e6": {
+"text": "많으니까준비 시간을 넉넉하게 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0b9ce0e0634b": {
+"text": "많으니까준비 시간을 넉넉하게 넣어 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"60fc549d900f": {
+"text": "담았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cf09b40c37c7": {
+"text": "담았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"37253f19734b": {
+"text": "사장님, 기사님 오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3831dccc92fe": {
+"text": "사장님, 기사님 오셨어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"32bf4c2d4b94": {
+"text": "아메리카노 두 잔 나왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c06535a7310a": {
+"text": "아메리카노 두 잔 나왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c93d2271598a": {
+"text": "버터떡 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a2f542c5e55b": {
+"text": "버터떡 넣었어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"259dfb1631f2": {
+"text": "○○가 빠졌어요. 지금 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"91c3decd6772": {
+"text": "○○가 빠졌어요. 지금 넣을게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f1da166e7845": {
+"text": "진열대",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"60f78977cc71": {
+"text": "진열대",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b1a1514c3f23": {
+"text": "진열하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"42bed3b55b49": {
+"text": "진열하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fada213428de": {
+"text": "품절",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"947c3a4bdf8c": {
+"text": "품절",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"527934ce86b2": {
+"text": "다 팔리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ad010e88af42": {
+"text": "다 팔리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dc8149134696": {
+"text": "굽다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"773111702a91": {
+"text": "굽다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7c952d165a62": {
+"text": "오븐",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3af8333b7222": {
+"text": "오븐",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2d3945afeca2": {
+"text": "갓 구운",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"52b321b8e4f2": {
+"text": "갓 구운",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e9ed73d461c7": {
+"text": "새로 나오다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6135e2c6f43c": {
+"text": "새로 나오다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f3b3840e71b7": {
+"text": "한 판",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"acc4a93b39e0": {
+"text": "한 판",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"496d734469f6": {
+"text": "몇 시쯤",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0223f5921081": {
+"text": "몇 시쯤",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9770254ffced": {
+"text": "쟁반",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2690c7f3079b": {
+"text": "쟁반",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f703cd5c2c66": {
+"text": "집게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"25845544bf21": {
+"text": "집게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"de7e3ae6bbdd": {
+"text": "대신",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"40969c924ee1": {
+"text": "대신",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7b898fecd724": {
+"text": "죄송해요, 지금은 다 팔렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7b32cf7cdfb1": {
+"text": "죄송해요, 지금은 다 팔렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bb30f0473942": {
+"text": "20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4706d50f88c1": {
+"text": "20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ca13d39f01e": {
+"text": "기다리시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d2aa65a6de36": {
+"text": "기다리시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f31cdf771667": {
+"text": "오늘은 그 빵은 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2236e5f6734e": {
+"text": "오늘은 그 빵은 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4a09e641a5b7": {
+"text": "대신 이건 어떠세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3837ba65dd90": {
+"text": "대신 이건 어떠세요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2b18401df218": {
+"text": "지금 막 나왔어요. 따뜻해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"738a426b26a3": {
+"text": "지금 막 나왔어요. 따뜻해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f9b08cfc2375": {
+"text": "몇 개 남았어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3f53177851a9": {
+"text": "몇 개 남았어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a8bb81675127": {
+"text": "쟁반이랑 집게는 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7de33607d7de": {
+"text": "쟁반이랑 집게는 여기 있습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e1ee4d4b93e3": {
+"text": "소금빵은 20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"df6b5b6fc995": {
+"text": "소금빵은 20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2f05202a275a": {
+"text": "까눌레는 오후에 한 판 더 구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a0c23595c192": {
+"text": "까눌레는 오후에 한 판 더 구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0248dce0662c": {
+"text": "이건 인기가 많아서 금방 다 팔릴 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9233ee59d988": {
+"text": "이건 인기가 많아서 금방 다 팔릴 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ba8cb26aea69": {
+"text": "오늘은 바게트가 조금 남을 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c36fd65b1f75": {
+"text": "오늘은 바게트가 조금 남을 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d137ec5a95e5": {
+"text": "따뜻할 때 드시면 더 맛있을 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"74c75755c545": {
+"text": "따뜻할 때 드시면 더 맛있을 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cd7e22989f89": {
+"text": "두바이초코바게트는 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ac053a061353": {
+"text": "두바이초코바게트는 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"07e164d6f94e": {
+"text": "오븐이 꽉 차서 지금은 더 못 구워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"67125f73dfb6": {
+"text": "오븐이 꽉 차서 지금은 더 못 구워요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"741c810e0516": {
+"text": "까눌레는 다 팔려서 지금은 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b951ef80d85e": {
+"text": "까눌레는 다 팔려서 지금은 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"62af30af2be3": {
+"text": "이 바게트는 많이 안 달아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"681e12969ca1": {
+"text": "이 바게트는 많이 안 달아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4e281851eea9": {
+"text": "아직 못 진열했어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b87a8dfbcce8": {
+"text": "아직 못 진열했어요. 1분만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f5f2dbffe091": {
+"text": "저기요, 소금빵 없어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"92ef0cc5776d": {
+"text": "저기요, 소금빵 없어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"eb044ff37f4b": {
+"text": "아, 언제 또 나와요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7aa6a6503f13": {
+"text": "아, 언제 또 나와요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"78b10bde0007": {
+"text": "지금 오븐에 한 판 있어요. 20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cfad5a41105d": {
+"text": "지금 오븐에 한 판 있어요. 20분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f20aa3266d87": {
+"text": "20분이요? 좀 기네요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0a02f1f3cd40": {
+"text": "20분이요? 좀 기네요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"217a933ca58d": {
+"text": "기다리시겠어요? 아니면 대신 버터떡은 어떠세요? 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8c5c5ddf42d0": {
+"text": "기다리시겠어요? 아니면 대신 버터떡은 어떠세요? 쫀득하고 고소해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ac2db8b765e2": {
+"text": "버터떡은 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d67c84feaf1d": {
+"text": "버터떡은 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"836fd0f4474f": {
+"text": "하나에 이천 원이에요. 오리지널이랑 초코가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"814c35a35d03": {
+"text": "하나에 이천 원이에요. 오리지널이랑 초코가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"34002b97fa13": {
+"text": "그럼 오리지널 두 개 주세요. 소금빵은 다음에 살게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"ef0af09d0e29": {
+"text": "그럼 오리지널 두 개 주세요. 소금빵은 다음에 살게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"8edac12b0574": {
+"text": "네, 버터떡 두 개, 사천 원입니다. 다음에는 갓 구운 소금빵 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b13d0f683c9a": {
+"text": "네, 버터떡 두 개, 사천 원입니다. 다음에는 갓 구운 소금빵 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b7f32b6b6d6e": {
+"text": "두바이초코바게트 있어요? 인스타에서 보고 왔어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"5072e0a4fb09": {
+"text": "두바이초코바게트 있어요? 인스타에서 보고 왔어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"37aba7e52a55": {
+"text": "아, 죄송해요. 그건 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"44e87755bcaf": {
+"text": "아, 죄송해요. 그건 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c6719cc67aac": {
+"text": "내일은 나와요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c7630521ab40": {
+"text": "내일은 나와요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b2eb6f3cd82e": {
+"text": "제가 지금 확실히는 몰라서요… 사장님께 여쭤보고 알려 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1b78dbee26f9": {
+"text": "제가 지금 확실히는 몰라서요… 사장님께 여쭤보고 알려 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ed2870daab94": {
+"text": "사장님, 두바이초코바게트 내일 나와요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"55c171d4c96f": {
+"text": "사장님, 두바이초코바게트 내일 나와요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b5f681a56968": {
+"text": "내일 오후에 구울 거예요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"80309ab6f620": {
+"text": "내일 오후에 구울 거예요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"b75e1cb0a5fa": {
+"text": "손님, 내일 오후에 나올 거예요. 대신 오늘은 초코바게트 어떠세요? 육천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"26a69bb930e2": {
+"text": "손님, 내일 오후에 나올 거예요. 대신 오늘은 초코바게트 어떠세요? 육천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"78a904d0810c": {
+"text": "그럼 그거 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c07a530a5859": {
+"text": "그럼 그거 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b0e33ee42813": {
+"text": "리나 씨, 소금빵 나왔어요. 진열해 줄래요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"92afc176a77a": {
+"text": "리나 씨, 소금빵 나왔어요. 진열해 줄래요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"a79e0113bf56": {
+"text": "네! 손님, 소금빵 지금 막 나왔어요. 따뜻해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1fc33cd3842d": {
+"text": "네! 손님, 소금빵 지금 막 나왔어요. 따뜻해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2d3cbf82a30c": {
+"text": "오, 그럼 소금빵도 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"5562da6f1d09": {
+"text": "오, 그럼 소금빵도 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"86de23c90b47": {
+"text": "네, 초코바게트 하나, 소금빵 하나, 모두 만 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c951909fcc57": {
+"text": "네, 초코바게트 하나, 소금빵 하나, 모두 만 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"666ddbae7b69": {
+"text": "까눌레는 다 팔렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a437d72889d5": {
+"text": "까눌레는 다 팔렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"66375b964eb3": {
+"text": "30분쯤 뒤에 나올 거예요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7dd0470678ae": {
+"text": "30분쯤 뒤에 나올 거예요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"412c646df699": {
+"text": "오늘은 안 구워요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9f187d3fda25": {
+"text": "오늘은 안 구워요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d5860d4a9de8": {
+"text": "버터떡 두 개, 까눌레 한 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"03d46d784637": {
+"text": "버터떡 두 개, 까눌레 한 개요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a38d375f05f7": {
+"text": "나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"02a23618001c": {
+"text": "나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"585d0069271b": {
+"text": "구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"accd0577cfc3": {
+"text": "구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"17fd7154586d": {
+"text": "다 팔려서 지금은 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c6933c3062a9": {
+"text": "다 팔려서 지금은 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c4f228ed3173": {
+"text": "이 빵은 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"45baf0e75d87": {
+"text": "이 빵은 오늘 안 나와요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2652ba1926c1": {
+"text": "상자가 없어서 지금은 포장 못 해요 .",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"19a59c8810ba": {
+"text": "상자가 없어서 지금은 포장 못 해요 .",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ac70b6139c55": {
+"text": "다 팔릴 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1d4dc2c441d6": {
+"text": "다 팔릴 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"174de07e8cc5": {
+"text": "소금빵 곧 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"460a5ebee13e": {
+"text": "소금빵 곧 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8b7a2b0a05c9": {
+"text": "에그타르트는 품절이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0ec3cfb1cab5": {
+"text": "에그타르트는 품절이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"37f894eca907": {
+"text": "다 팔려서 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ea8ff261de47": {
+"text": "다 팔려서 못 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8d0b63c5de6f": {
+"text": "지금은 포장 못 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2366b347ae1a": {
+"text": "지금은 포장 못 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bd641a8b1e28": {
+"text": "오후에 한 판 더 구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c8e8663cceef": {
+"text": "오후에 한 판 더 구울 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bdd161fb5094": {
+"text": "15분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e066e011bba6": {
+"text": "15분쯤 뒤에 새로 나올 거예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"105346e93c80": {
+"text": "휘낭시에 몇 개 남았어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c82cfbf28c78": {
+"text": "휘낭시에 몇 개 남았어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"28a803eea0bf": {
+"text": "사과하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9ef1fdb064f2": {
+"text": "사과하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9f112a847716": {
+"text": "죄송하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"13915cf77c47": {
+"text": "죄송하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"995e09575057": {
+"text": "잘못",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c306b73f3e39": {
+"text": "잘못",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3924b00d96bc": {
+"text": "실수",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ed5e9dac793b": {
+"text": "실수",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"023270d5a50b": {
+"text": "다시 만들다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"359a03f6e1db": {
+"text": "다시 만들다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7e35c8ba7173": {
+"text": "새로",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7aad5c4fefc7": {
+"text": "새로",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4294783f4723": {
+"text": "헷갈리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"704cac81db89": {
+"text": "헷갈리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"57465a673955": {
+"text": "비슷하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"66c6e4774fa5": {
+"text": "비슷하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3628669e4999": {
+"text": "늦다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e24961875a26": {
+"text": "늦다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ce2664341299": {
+"text": "기다리게 하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e1035c0004d6": {
+"text": "기다리게 하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a094ae091007": {
+"text": "쏟다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3de535048a1d": {
+"text": "쏟다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1151682a3bf3": {
+"text": "빠뜨리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1991e36e0c1b": {
+"text": "빠뜨리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"34d0ce870dc8": {
+"text": "다시 확인하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7f2053c671d9": {
+"text": "다시 확인하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5da42848f2a8": {
+"text": "불편",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"64a7660cb069": {
+"text": "불편",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"899ebff71d68": {
+"text": "정말 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0b2f238a7264": {
+"text": "정말 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"659d77e8e504": {
+"text": "제가 잘못 드렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bb70fb223391": {
+"text": "제가 잘못 드렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"98751d8e9d1c": {
+"text": "바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"82a49346d744": {
+"text": "바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d2a42fab6ee5": {
+"text": "새 걸로 바꿔 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0f260cf1c867": {
+"text": "새 걸로 바꿔 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"699cf0e4baee": {
+"text": "기다리게 해서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4d1d268218ef": {
+"text": "기다리게 해서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"90ddcd055225": {
+"text": "혹시 어떤 거 주문하셨는지 다시 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7bbec7feeb50": {
+"text": "혹시 어떤 거 주문하셨는지 다시 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"baf4ab6a76b2": {
+"text": "그대로 드셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f625684571b9": {
+"text": "그대로 드셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"58a2fcce1d72": {
+"text": "다음부터 더 조심할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4eed7658faeb": {
+"text": "다음부터 더 조심할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8ab8ffb9bcf1": {
+"text": "음료가 늦게 나와서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9450dbeb9e56": {
+"text": "음료가 늦게 나와서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3743dd91ee16": {
+"text": "메뉴를 잘못 드려서 정말 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e92b1680d19d": {
+"text": "메뉴를 잘못 드려서 정말 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dc456beb996c": {
+"text": "오래 기다리게 해서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4c465a112299": {
+"text": "오래 기다리게 해서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cbeb3e6595cc": {
+"text": "이름이 비슷해서 제가 헷갈렸어요. 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f2f323e2cff5": {
+"text": "이름이 비슷해서 제가 헷갈렸어요. 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dab841c4c630": {
+"text": "샷 추가를 빠뜨려서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"95a0b490b751": {
+"text": "샷 추가를 빠뜨려서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"29890ac1c4a3": {
+"text": "주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"10193d1e03ac": {
+"text": "주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"39aaa8aa22cb": {
+"text": "테이블은 제가 닦을게요. 그대로 앉아 계세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8853d1a8e54c": {
+"text": "테이블은 제가 닦을게요. 그대로 앉아 계세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f5951bf09121": {
+"text": "저기요, 저 카페라테 시켰는데 이거 바닐라라테 같아요. 달아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4647d13e28be": {
+"text": "저기요, 저 카페라테 시켰는데 이거 바닐라라테 같아요. 달아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9b773cd49573": {
+"text": "아, 정말 죄송합니다. 제가 주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8ba6dc62082e": {
+"text": "아, 정말 죄송합니다. 제가 주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5837319201e3": {
+"text": "아이스 카페라테 맞네요. 제가 잘못 드렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fa496d0232a5": {
+"text": "아이스 카페라테 맞네요. 제가 잘못 드렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7f6f33710b33": {
+"text": "네, 단 건 못 마셔서요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"56032945ce4a": {
+"text": "네, 단 건 못 마셔서요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"50dd47ca4d6d": {
+"text": "메뉴를 잘못 드려서 정말 죄송합니다. 바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"776dc8e2648b": {
+"text": "메뉴를 잘못 드려서 정말 죄송합니다. 바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1a8aed2ee4e2": {
+"text": "오래 걸려요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"06125c1cdf7f": {
+"text": "오래 걸려요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"deefd106db7a": {
+"text": "아니요, 2분이면 돼요. 자리에 앉아 계시면 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"83222a34bf90": {
+"text": "아니요, 2분이면 돼요. 자리에 앉아 계시면 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"584f8d913e46": {
+"text": "네, 고마워요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a2551eb37c8e": {
+"text": "네, 고마워요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2937392a7fc9": {
+"text": "기다리게 해서 죄송합니다. 아이스 카페라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ef01567e5373": {
+"text": "기다리게 해서 죄송합니다. 아이스 카페라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1955d1bcd2ac": {
+"text": "맛있게 드세요. 다음부터 더 조심할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b658452ca3c8": {
+"text": "맛있게 드세요. 다음부터 더 조심할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bb8c2791a915": {
+"text": "아까 아메리카노 샷 추가했는데 너무 연해요. 그리고 꽤 오래 기다렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3d5c16765d31": {
+"text": "아까 아메리카노 샷 추가했는데 너무 연해요. 그리고 꽤 오래 기다렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"7a909c989b18": {
+"text": "오래 기다리게 해서 정말 죄송합니다. 영수증 잠깐 볼 수 있을까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"27257dd18cef": {
+"text": "오래 기다리게 해서 정말 죄송합니다. 영수증 잠깐 볼 수 있을까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"77235fb11a73": {
+"text": "여기요. 사천칠백 원 냈어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bc7ea7920777": {
+"text": "여기요. 사천칠백 원 냈어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"328888ea4517": {
+"text": "네, 샷 추가 맞네요. 제가 샷 추가를 빠뜨렸어요. 빠뜨려서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6adc3098a955": {
+"text": "네, 샷 추가 맞네요. 제가 샷 추가를 빠뜨렸어요. 빠뜨려서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ba050e8cca73": {
+"text": "지금 바빠서 오래는 못 기다려요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"48158e2f568f": {
+"text": "지금 바빠서 오래는 못 기다려요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a617bb46f524": {
+"text": "그럼 지금 이 잔에 샷만 바로 넣어 드릴까요, 아니면 새로 만들어 드릴까요? 샷만 넣으면 1분이면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"dd5e8465a2f8": {
+"text": "그럼 지금 이 잔에 샷만 바로 넣어 드릴까요, 아니면 새로 만들어 드릴까요? 샷만 넣으면 1분이면 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"74c7b4ece24b": {
+"text": "새로 해 주세요. 얼음이 많이 녹았어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"395a56606f33": {
+"text": "새로 해 주세요. 얼음이 많이 녹았어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b746447effb7": {
+"text": "네, 새로 만들어 드릴게요. 제일 먼저 만들게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c7fe17634b33": {
+"text": "네, 새로 만들어 드릴게요. 제일 먼저 만들게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2568962c0730": {
+"text": "사장님, 제가 샷 추가를 빠뜨려서 아메리카노 하나 다시 만들어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"db1d85f2d6d8": {
+"text": "사장님, 제가 샷 추가를 빠뜨려서 아메리카노 하나 다시 만들어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"042cab368bd9": {
+"text": "네, 괜찮아요. 버터떡 하나 같이 드려요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"3d98d2a0020c": {
+"text": "네, 괜찮아요. 버터떡 하나 같이 드려요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"2a705dba16aa": {
+"text": "손님, 새로 만든 아이스 아메리카노 나왔습니다. 기다리게 해서 죄송합니다. 버터떡 하나 같이 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1ec5f1e915df": {
+"text": "손님, 새로 만든 아이스 아메리카노 나왔습니다. 기다리게 해서 죄송합니다. 버터떡 하나 같이 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ced78575430a": {
+"text": "라테 시켰는데 이거 달아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"1c4dda6663b0": {
+"text": "라테 시켰는데 이거 달아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"52b6044e57d7": {
+"text": "샷 추가했는데 연해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"16d630034952": {
+"text": "샷 추가했는데 연해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a3509ef94093": {
+"text": "아까부터 기다렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"870f30c0723d": {
+"text": "아까부터 기다렸어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"77ff6811c75b": {
+"text": "아이스 카페라테 한 잔이랑 에그타르트 하나 샀어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9bd62e3c36eb": {
+"text": "아이스 카페라테 한 잔이랑 에그타르트 하나 샀어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"193cde10d9a4": {
+"text": "늦어서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f960eae9cbad": {
+"text": "늦어서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ef9d3d8296a1": {
+"text": "드려서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"15e1fdc52900": {
+"text": "드려서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"66768700afc5": {
+"text": "해서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d36ae795b240": {
+"text": "해서죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e54818b395cb": {
+"text": "만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a12044e7ff15": {
+"text": "만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"52fb6f2a069d": {
+"text": "바꿔 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5cde018f937e": {
+"text": "바꿔 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a1f9e4cc2943": {
+"text": "확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7b777a28d0d2": {
+"text": "확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ba43014910e1": {
+"text": "늦어서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1acff4fb01fa": {
+"text": "늦어서 죄송합니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"00bc44eb58f8": {
+"text": "손님, 정말 죄송합니다. 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"615aa478ece2": {
+"text": "손님, 정말 죄송합니다. 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fb1a438df149": {
+"text": "새로 만든 라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6f7f18e6217c": {
+"text": "새로 만든 라테 나왔습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ddd9b8081775": {
+"text": "주문하신 게 카페라테 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ff0ffcd71cb6": {
+"text": "주문하신 게 카페라테 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bb6581f5f93a": {
+"text": "제가 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"90824b9c16c1": {
+"text": "제가 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"be46e1c2b77f": {
+"text": "정말 죄송합니다. 제가 주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ee5da595837e": {
+"text": "정말 죄송합니다. 제가 주문서 다시 확인할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f20b82f9d119": {
+"text": "마감",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"adc1bff4b080": {
+"text": "마감",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fb1bea61d773": {
+"text": "청소하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"74918d3ab43a": {
+"text": "청소하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8de18cecebd4": {
+"text": "닦다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5bbca70ea306": {
+"text": "닦다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"efa104ac69a0": {
+"text": "정리하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"28a637140524": {
+"text": "정리하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1efc8019e2b2": {
+"text": "식기세척기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"51fc34e73fd9": {
+"text": "식기세척기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"25b2cd761473": {
+"text": "남은 빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"19a10d0f6ea6": {
+"text": "남은 빵",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5ecb203fc82d": {
+"text": "할인 스티커",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a814f3c3ea0e": {
+"text": "할인 스티커",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8e3f26002deb": {
+"text": "행주",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5970eb4169f4": {
+"text": "행주",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2641114e4452": {
+"text": "대걸레",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"303462fc5df1": {
+"text": "대걸레",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c3137b138a9d": {
+"text": "쓸다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"aaaed33670b0": {
+"text": "쓸다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"448b1b38fbe1": {
+"text": "쓰레기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c492e94e93d5": {
+"text": "쓰레기",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"733c90e67210": {
+"text": "분리수거",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b974aa7f09dd": {
+"text": "분리수거",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"04c34af0b64d": {
+"text": "헹구다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5512e2367d96": {
+"text": "헹구다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a45f7c54e75a": {
+"text": "냉장고",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f922f762be40": {
+"text": "냉장고",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4ea19edb46b0": {
+"text": "끄다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1e7bfc2459aa": {
+"text": "끄다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e5fe31620c50": {
+"text": "이제 마감 준비할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9a8eed357488": {
+"text": "이제 마감 준비할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"72dedb572a8a": {
+"text": "지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ab7b7f596b8e": {
+"text": "지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"06b13fd4ec60": {
+"text": "테이블 다 닦았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"220b366ae38a": {
+"text": "테이블 다 닦았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1be81fa0bd4d": {
+"text": "세척기 돌릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a3aca94cb966": {
+"text": "세척기 돌릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9addd6e321ad": {
+"text": "이건 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ab24d5683f3e": {
+"text": "이건 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9528d5bd5667": {
+"text": "쓰레기는 제가 버리고 올게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"450aa0d94d61": {
+"text": "쓰레기는 제가 버리고 올게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ede6dbbff01d": {
+"text": "다 끝났어요. 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"725abea3732d": {
+"text": "다 끝났어요. 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"39d21349ebcd": {
+"text": "오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ef54343237ed": {
+"text": "오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7a4c4a7eb4c1": {
+"text": "테이블을 닦고 나서 의자를 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4ce9bef2716f": {
+"text": "테이블을 닦고 나서 의자를 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"17b7cb2ff23a": {
+"text": "바닥을 쓸고 나서 대걸레로 닦아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1cf24e0afc6f": {
+"text": "바닥을 쓸고 나서 대걸레로 닦아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c22996ad662f": {
+"text": "컵을 헹구고 나서 세척기에 넣어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1c22190c07b9": {
+"text": "컵을 헹구고 나서 세척기에 넣어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"00c57b3463d1": {
+"text": "오븐을 끄고 나서 진열대를 정리해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7209629452be": {
+"text": "오븐을 끄고 나서 진열대를 정리해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1ea241174c30": {
+"text": "손님이 다 나가시고 나서 바닥 청소를 시작해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c4719265d978": {
+"text": "손님이 다 나가시고 나서 바닥 청소를 시작해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c88f5bc9d042": {
+"text": "우유랑 크림은 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4bcff023c938": {
+"text": "우유랑 크림은 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f9fcc5de66df": {
+"text": "마감 전에 할인 스티커를 붙여야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1af21be98cd1": {
+"text": "마감 전에 할인 스티커를 붙여야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"95ee80887aea": {
+"text": "오븐은 꼭 꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"dde637101220": {
+"text": "오븐은 꼭 꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fddf2d0a9a42": {
+"text": "컵이랑 뚜껑은 따로 버려야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3e6654c20e23": {
+"text": "컵이랑 뚜껑은 따로 버려야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"efd6659f43a0": {
+"text": "커피 머신도 닦아야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b1bda29d1b84": {
+"text": "커피 머신도 닦아야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b1e2508ff57a": {
+"text": "리나 씨, 이제 마감 준비해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"a25baa0a21d9": {
+"text": "리나 씨, 이제 마감 준비해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"1f7fe893ab54": {
+"text": "네. 뭐부터 해야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"36ee503c1ba2": {
+"text": "네. 뭐부터 해야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"71f5bb3695be": {
+"text": "먼저 남은 빵에 할인 스티커 붙여 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d2e0918257fb": {
+"text": "먼저 남은 빵에 할인 스티커 붙여 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"bf2b36aee646": {
+"text": "네. 스티커 붙이고 나서 진열대 정리할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"505f0884c87f": {
+"text": "네. 스티커 붙이고 나서 진열대 정리할게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e9eeba4d2883": {
+"text": "좋아요. 그리고 우유는 꼭 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"67dbc903184c": {
+"text": "좋아요. 그리고 우유는 꼭 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"76ac592261db": {
+"text": "네, 알겠습니다. 컵은 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0c261c74fc12": {
+"text": "네, 알겠습니다. 컵은 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"863cff0af92a": {
+"text": "헹구고 나서 세척기에 넣어요. 다 넣고 나서 세척기 돌려 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0b282cc9fb3f": {
+"text": "헹구고 나서 세척기에 넣어요. 다 넣고 나서 세척기 돌려 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"7725392e26e1": {
+"text": "네. 커피 머신도 닦아야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"edbe6b2bf35f": {
+"text": "네. 커피 머신도 닦아야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b009195fc934": {
+"text": "그건 제가 할게요. 리나 씨는 테이블 닦고 나서 바닥 쓸어 줘요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"912e8d3d91a5": {
+"text": "그건 제가 할게요. 리나 씨는 테이블 닦고 나서 바닥 쓸어 줘요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c795034c858c": {
+"text": "네. 다 끝나면 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d1139c4f88c3": {
+"text": "네. 다 끝나면 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"096520a76b28": {
+"text": "아직 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4a4f7189814e": {
+"text": "아직 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5ceff01f03af": {
+"text": "네, 어서 오세요. 지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7c4afe5e6aef": {
+"text": "네, 어서 오세요. 지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"72bf061dc28b": {
+"text": "아, 좋네요. 뭐가 남았어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bacd82500eaa": {
+"text": "아, 좋네요. 뭐가 남았어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"3544121d469f": {
+"text": "소금빵 두 개, 앙버터 소금빵 하나, 스콘 세 개 남았어요. 스티커 붙은 건 다 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"948b073ec6b5": {
+"text": "소금빵 두 개, 앙버터 소금빵 하나, 스콘 세 개 남았어요. 스티커 붙은 건 다 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"791fc139606b": {
+"text": "얼마나 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"16a40f4616b1": {
+"text": "얼마나 할인돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0326bd78158c": {
+"text": "저녁 7시가 넘어서 할인 폭 할인해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2749d8be491e": {
+"text": "저녁 7시가 넘어서 할인 폭 할인해 드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3f3a417cfe0e": {
+"text": "그럼 소금빵 두 개랑 스콘 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3fdd9d7f862e": {
+"text": "그럼 소금빵 두 개랑 스콘 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e8b45a32a49a": {
+"text": "네, 포장해 드릴게요. 저희가 곧 마감이라서 바닥이 조금 젖어 있을 수 있어요. 조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"129287e223bf": {
+"text": "네, 포장해 드릴게요. 저희가 곧 마감이라서 바닥이 조금 젖어 있을 수 있어요. 조심하세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c1964a46400c": {
+"text": "네. 아, 화장실 써도 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e75a28de5c42": {
+"text": "네. 아, 화장실 써도 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"82f9b4c987e9": {
+"text": "네, 쓰셔도 돼요. 저쪽이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"66cb59e1a4d6": {
+"text": "네, 쓰셔도 돼요. 저쪽이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6df33bf13c82": {
+"text": "사장님, 테이블 다 닦았어요. 세척기도 돌렸어요. 다 끝났어요. 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"967f872396d2": {
+"text": "사장님, 테이블 다 닦았어요. 세척기도 돌렸어요. 다 끝났어요. 확인해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7f313a19752b": {
+"text": "수고했어요. 쓰레기만 버리고 가요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"25ba76f933c8": {
+"text": "수고했어요. 쓰레기만 버리고 가요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"877781073c71": {
+"text": "네. 쓰레기는 분리수거하고 나서 버릴게요. 오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0a6783b6073c": {
+"text": "네. 쓰레기는 분리수거하고 나서 버릴게요. 오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"74346aae4843": {
+"text": "컵 헹구고 나서 세척기에 넣어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f030caa0641a": {
+"text": "컵 헹구고 나서 세척기에 넣어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9281792d8600": {
+"text": "바닥 쓸고 나서 대걸레로 닦아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"527f102958bd": {
+"text": "바닥 쓸고 나서 대걸레로 닦아요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c1229b1f9ae4": {
+"text": "오븐은 꼭 꺼야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"cc94d59aa714": {
+"text": "오븐은 꼭 꺼야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6afff4fa5625": {
+"text": "우유는 어디에 넣어야 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"ee9d269ac786": {
+"text": "우유는 어디에 넣어야 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"bc3cefaf977f": {
+"text": "닦고 나서의자를 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9d41f3647e3b": {
+"text": "닦고 나서의자를 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d8d0c10ec861": {
+"text": "헹구고 나서세척기에 넣어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f9bf9cd1c419": {
+"text": "헹구고 나서세척기에 넣어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"66f8b8d75e5a": {
+"text": "넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cd2494ba81f1": {
+"text": "넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"27d9ccc04b5a": {
+"text": "꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"17f817ec072e": {
+"text": "꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"13e35783f0fd": {
+"text": "정리하고 나서바닥을 쓸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"56e14340d4e6": {
+"text": "정리하고 나서바닥을 쓸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"45aef11fa712": {
+"text": "버려야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3451453b3d04": {
+"text": "버려야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f570a12fb62b": {
+"text": "테이블 닦고 나서 의자 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9c091a3cdc9b": {
+"text": "테이블 닦고 나서 의자 올려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"93569444456d": {
+"text": "냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4c97502aae35": {
+"text": "냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1c9fe950695b": {
+"text": "남은 빵 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9de11c4fee16": {
+"text": "남은 빵 할인돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c5561a91b3cb": {
+"text": "바닥을 쓸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3e78f55bac25": {
+"text": "바닥을 쓸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c1e07d59b597": {
+"text": "오븐 꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0c70d74eca59": {
+"text": "오븐 꺼야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6c9def0ba127": {
+"text": "어서 오세요. 지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5ec84a6ee82c": {
+"text": "어서 오세요. 지금 남은 빵 할인하고 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"17277a46302d": {
+"text": "우유는 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bd216ef8d6b0": {
+"text": "우유는 냉장고에 넣어야 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9d5abbefe830": {
+"text": "사장님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"137e89c2c677": {
+"text": "사장님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cafdad518dcc": {
+"text": "보고하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ef147d5944e1": {
+"text": "보고하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ee4566160d17": {
+"text": "여쭤보다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"843a2db1f847": {
+"text": "여쭤보다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7b49a56cc65b": {
+"text": "말씀드리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e61e6377c623": {
+"text": "말씀드리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c55452524868": {
+"text": "부족하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5d1939c321a8": {
+"text": "부족하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"99c1d6a5bec6": {
+"text": "떨어지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"efde110ad708": {
+"text": "떨어지다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"86c791c662b3": {
+"text": "채우다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1a98c1f7748c": {
+"text": "채우다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"50869201f92c": {
+"text": "원두",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fe0ba90df86b": {
+"text": "원두",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d7718d65eabe": {
+"text": "시럽",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8bbdd08d48c0": {
+"text": "시럽",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0fbc4a4787b3": {
+"text": "컵 뚜껑",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"faa48313c432": {
+"text": "컵 뚜껑",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5e7343726632": {
+"text": "창고",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f893eda37d8b": {
+"text": "창고",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"aa5f8e905983": {
+"text": "고장 나다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"acbe5a27739d": {
+"text": "고장 나다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"34aa09a40029": {
+"text": "쉬는 시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"258a4d72b63f": {
+"text": "쉬는 시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f3846a186d95": {
+"text": "출근하다. 퇴근하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0258fab026dc": {
+"text": "출근하다. 퇴근하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"22748dddf06d": {
+"text": "확인 부탁드려요",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"40ce3cc2984e": {
+"text": "확인 부탁드려요",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3e9356f6f3c4": {
+"text": "사장님, 이거 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f0c7b9c13b96": {
+"text": "사장님, 이거 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cd1887e72217": {
+"text": "잠깐 여쭤봐도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2b47a2041981": {
+"text": "잠깐 여쭤봐도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"119f4e610327": {
+"text": "○○가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ddb470547682": {
+"text": "○○가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8b2e0ec57bca": {
+"text": "○○가 조금 부족해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ac1add95f956": {
+"text": "○○가 조금 부족해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fea82e3e6d1e": {
+"text": "창고에서 가져와서 채웠어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"21d647f779a7": {
+"text": "창고에서 가져와서 채웠어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d74998fd6886": {
+"text": "제가 해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8cec5349f2ca": {
+"text": "제가 해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"06be80fa08b2": {
+"text": "이건 버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f8de93873e03": {
+"text": "이건 버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ae3a8f3a26c8": {
+"text": "확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"30e7f5c78df8": {
+"text": "확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"375f4b6fb967": {
+"text": "창고에서 컵 뚜껑 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7acd899f8426": {
+"text": "창고에서 컵 뚜껑 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e7b2212b1abe": {
+"text": "쉬는 시간에 남은 빵 먹어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e42cf428d10a": {
+"text": "쉬는 시간에 남은 빵 먹어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"744ea14e6739": {
+"text": "새 원두 열어도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6ce44be5bcd6": {
+"text": "새 원두 열어도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"619deb3573dd": {
+"text": "이 행주 사용해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1206e3fa1b3c": {
+"text": "이 행주 사용해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1156ab193cd8": {
+"text": "손님, 여기 앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"aca3881bf58c": {
+"text": "손님, 여기 앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4891c5841b99": {
+"text": "우유는 밖에 오래 두면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9bcd42c4c059": {
+"text": "우유는 밖에 오래 두면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9e568fed2438": {
+"text": "이 박스는 버리면 안 돼요. 선물세트 상자예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1a8055e0e708": {
+"text": "이 박스는 버리면 안 돼요. 선물세트 상자예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fe44e691aefa": {
+"text": "뜨거운 오븐 문은 맨손으로 만지면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b3687de70d6e": {
+"text": "뜨거운 오븐 문은 맨손으로 만지면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"85ff13a5c3bd": {
+"text": "시럽 두 개를 한 통에 섞으면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d847372a15e6": {
+"text": "시럽 두 개를 한 통에 섞으면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"466c79a2dc16": {
+"text": "사장님, 오늘 30분 일찍 퇴근하면 안 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e04cccced08": {
+"text": "사장님, 오늘 30분 일찍 퇴근하면 안 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7d71e894815e": {
+"text": "사장님, 잠깐 여쭤봐도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"37b79bf464db": {
+"text": "사장님, 잠깐 여쭤봐도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7c3feed3a79d": {
+"text": "네, 말해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c9e31e1eb6a6": {
+"text": "네, 말해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"65e45acc5ce5": {
+"text": "아이스 컵 뚜껑이 다 떨어졌어요. 창고에서 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c7482feb15e3": {
+"text": "아이스 컵 뚜껑이 다 떨어졌어요. 창고에서 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c32688f7e899": {
+"text": "네, 가져와도 돼요. 창고 오른쪽 위 칸에 있어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"5f91b3d0c757": {
+"text": "네, 가져와도 돼요. 창고 오른쪽 위 칸에 있어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5036ffe33bd1": {
+"text": "네. 그리고 바닐라 시럽도 조금 부족해요. 새 거 열어도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f35e41b3df6a": {
+"text": "네. 그리고 바닐라 시럽도 조금 부족해요. 새 거 열어도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fedb4f9e4cc4": {
+"text": "지금 거 다 쓰고 나서 열어요. 두 개 섞으면 안 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e9de9b2e440c": {
+"text": "지금 거 다 쓰고 나서 열어요. 두 개 섞으면 안 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9a2812a79d8c": {
+"text": "네, 알겠습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"992862c7592d": {
+"text": "네, 알겠습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cbd038eb553b": {
+"text": "사장님, 컵 뚜껑 창고에서 가져와서 채웠어요. 남은 건 두 줄이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9fbbcde86885": {
+"text": "사장님, 컵 뚜껑 창고에서 가져와서 채웠어요. 남은 건 두 줄이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"72b055daec88": {
+"text": "고마워요. 두 줄이면 내일 주문해야겠네요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"b49cd46a9ba9": {
+"text": "고마워요. 두 줄이면 내일 주문해야겠네요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"677c5006b35e": {
+"text": "네. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6d9f9b38722a": {
+"text": "네. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"00206df0cd4f": {
+"text": "지훈 씨, 그라인더가 이상해요. 원두가 안 나와요. 이거 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2e839d229715": {
+"text": "지훈 씨, 그라인더가 이상해요. 원두가 안 나와요. 이거 어떻게 해요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cca9473896f2": {
+"text": "아, 그거 가끔 막혀요. 전원 끄고 나서 위에 통을 빼 봐요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3202299596d1": {
+"text": "아, 그거 가끔 막혀요. 전원 끄고 나서 위에 통을 빼 봐요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"04d628ef29b5": {
+"text": "전원 안 끄고 빼면 안 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8b21ca6804ad": {
+"text": "전원 안 끄고 빼면 안 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c529ff91edb6": {
+"text": "네, 그러면 안 돼요. 위험해요. 꼭 끄고 나서 빼야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"cc3dc2308fed": {
+"text": "네, 그러면 안 돼요. 위험해요. 꼭 끄고 나서 빼야 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e751a66852e3": {
+"text": "네. 빼 봤는데 그래도 안 돼요. 고장 난 것 같아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"48406af1a1da": {
+"text": "네. 빼 봤는데 그래도 안 돼요. 고장 난 것 같아요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0187af070b04": {
+"text": "그럼 사장님께 말씀드려야 돼요. 지금 안 계시니까 문자 보내 봐요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"35e76f8b1c25": {
+"text": "그럼 사장님께 말씀드려야 돼요. 지금 안 계시니까 문자 보내 봐요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"fd04c27a8cc8": {
+"text": "문자로 보내도 돼요? 전화는 안 해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4c8ef7684ecc": {
+"text": "문자로 보내도 돼요? 전화는 안 해도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"deb805ac9755": {
+"text": "급하면 전화해요. 지금은 다른 그라인더 쓰면 되니까 문자로 해도 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bfd42a8093b7": {
+"text": "급하면 전화해요. 지금은 다른 그라인더 쓰면 되니까 문자로 해도 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"ffe89a3782f7": {
+"text": "사장님, 리나예요. 오른쪽 그라인더가 고장 난 것 같아요. 전원 끄고 통 빼 봤는데 원두가 안 나와요. 지금은 왼쪽 그라인더 쓰고 있어요. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a0666a3849b3": {
+"text": "사장님, 리나예요. 오른쪽 그라인더가 고장 난 것 같아요. 전원 끄고 통 빼 봤는데 원두가 안 나와요. 지금은 왼쪽 그라인더 쓰고 있어요. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6c9c0b7ac79a": {
+"text": "네, 내일 아침에 볼게요. 고마워요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"ec4fbae163b4": {
+"text": "네, 내일 아침에 볼게요. 고마워요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"274f1f993834": {
+"text": "두 개 섞으면 안 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7f2470f1ea2e": {
+"text": "두 개 섞으면 안 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c71e7910eb84": {
+"text": "네, 가져와도 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"92811de4e20d": {
+"text": "네, 가져와도 돼요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"120ab167218f": {
+"text": "원두가 다 떨어졌어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"94f3c3b12591": {
+"text": "원두가 다 떨어졌어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"84e48df87341": {
+"text": "오늘 조금 일찍 퇴근하면 안 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"efbed678372d": {
+"text": "오늘 조금 일찍 퇴근하면 안 돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b1832a959739": {
+"text": "가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c1716111363c": {
+"text": "가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3ac8c3611c00": {
+"text": "먹어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"347f7c8144f7": {
+"text": "먹어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"54a637ed7298": {
+"text": "버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"15c0d5799a7c": {
+"text": "버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"86144417ffa2": {
+"text": "섞으면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1437c3b0fc20": {
+"text": "섞으면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ede6e1cd7288": {
+"text": "앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"344ae14273b6": {
+"text": "앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"cb3d0fab8341": {
+"text": "열면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ad832884f76d": {
+"text": "열면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7ade33f33888": {
+"text": "원두가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5b80d6c872b9": {
+"text": "원두가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8bba2cbcfa20": {
+"text": "사장님께 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"058f4c57ec6d": {
+"text": "사장님께 말씀드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1eae4010f3e1": {
+"text": "이거 버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8cd84f555afe": {
+"text": "이거 버리면 안 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f589b0d07584": {
+"text": "사장님, 이 컵 버려도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d9ca1dd7aa53": {
+"text": "사장님, 이 컵 버려도 될까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"894af46f9135": {
+"text": "우유가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a97d02232c97": {
+"text": "우유가 다 떨어졌어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fcee911af53b": {
+"text": "네, 앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"35e86f21dde0": {
+"text": "네, 앉으셔도 돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c6305659209e": {
+"text": "전화",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b0ddf075a6ba": {
+"text": "전화",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b62ec9c18c4b": {
+"text": "전화를 받다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b06703faa9ca": {
+"text": "전화를 받다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5cdf8a407778": {
+"text": "영업시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2b4f3074d5e7": {
+"text": "영업시간",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3b41933be4af": {
+"text": "문을 열다. 닫다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0f41e6390d42": {
+"text": "문을 열다. 닫다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"65f6d6f9a36d": {
+"text": "쉬는 날",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6cae6a0d2fa9": {
+"text": "쉬는 날",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0ca229477d4e": {
+"text": "위치",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"81c801cb5398": {
+"text": "위치",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3db79f7f03a9": {
+"text": "근처",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4018f5302977": {
+"text": "근처",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"9764bd93db3d": {
+"text": "주차",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5c52d8413474": {
+"text": "주차",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"d7d19319fe8d": {
+"text": "오전. 오후",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b84bb37a24ce": {
+"text": "오전. 오후",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"936f4c42a81b": {
+"text": "평일. 주말",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"9d8788f2b61b": {
+"text": "평일. 주말",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0f45bf7866d6": {
+"text": "몇 시까지",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"68d1cf40a3f8": {
+"text": "몇 시까지",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1affa77e7482": {
+"text": "잘 안 들리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4315afba0e91": {
+"text": "잘 안 들리다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c8927559af30": {
+"text": "다시 전화하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e938bfae36bb": {
+"text": "다시 전화하다",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3e9d7458c701": {
+"text": "태백점",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"c379aca26c58": {
+"text": "태백점",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"bab68a601ab0": {
+"text": "네, 베이크우드 태백점입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7078c396de31": {
+"text": "네, 베이크우드 태백점입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b093009dc158": {
+"text": "무엇을 도와드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"00b8d8336917": {
+"text": "무엇을 도와드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c53d30878aa6": {
+"text": "저희는 여는 시간부터 닫는 시간까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4b3e42aae970": {
+"text": "저희는 여는 시간부터 닫는 시간까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f1919b0a8966": {
+"text": "쉬는 날은 쉬는 날이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a94b3561ce82": {
+"text": "쉬는 날은 쉬는 날이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4b9d5b34ccae": {
+"text": "죄송한데요, 잘 안 들려서요. 다시 한번 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"212ea05dee88": {
+"text": "죄송한데요, 잘 안 들려서요. 다시 한번 말씀해 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8e4139eb5474": {
+"text": "확인하고 다시 전화드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"d9ec56c0c89a": {
+"text": "확인하고 다시 전화드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"413b2432c22f": {
+"text": "감사합니다. 들어가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5832d4ad23e6": {
+"text": "감사합니다. 들어가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"efa68170356b": {
+"text": "소금빵은 다 팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b77639a8a948": {
+"text": "소금빵은 다 팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a7139f16bab1": {
+"text": "지금 까눌레가 두 개 남았는데요, 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fd968b7e6ca5": {
+"text": "지금 까눌레가 두 개 남았는데요, 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5f2e28aa1621": {
+"text": "지금 사장님이 안 계시는데요, 메모 남겨 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"da97f8b2fb4f": {
+"text": "지금 사장님이 안 계시는데요, 메모 남겨 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a97774f318ed": {
+"text": "저희 주차장은 주차 여부인데요, 근처에 근처 주차 장소가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"16bec962731e": {
+"text": "저희 주차장은 주차 여부인데요, 근처에 근처 주차 장소가 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6f7a663f1b65": {
+"text": "저녁 일곱 시부터 남은 빵을 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"513c68def0eb": {
+"text": "저녁 일곱 시부터 남은 빵을 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"37e6ebc7c8af": {
+"text": "평일은 까지, 주말은 까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"98d8eacd0467": {
+"text": "평일은 까지, 주말은 까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b443c5981282": {
+"text": "저는 오후 두 시부터 여섯 시까지 일해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2f2ffb3d94c0": {
+"text": "저는 오후 두 시부터 여섯 시까지 일해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"68f9857bfa16": {
+"text": "태백역에서 매장까지 걸리는 시간 걸려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a33d2d010480": {
+"text": "태백역에서 매장까지 걸리는 시간 걸려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"214ad4e17ca9": {
+"text": "네, 베이크우드 태백점입니다. 무엇을 도와드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b212cc4eb75a": {
+"text": "네, 베이크우드 태백점입니다. 무엇을 도와드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6bdaa8ca2c80": {
+"text": "안녕하세요. 오늘 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"bb68285c0551": {
+"text": "안녕하세요. 오늘 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e49e9f21c0dd": {
+"text": "오늘은 닫는 시간까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"bbc14deeaeb8": {
+"text": "오늘은 닫는 시간까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ba94f0027008": {
+"text": "내일은요? 내일 일요일인데.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"8472af364459": {
+"text": "내일은요? 내일 일요일인데.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"9fc03f3c2955": {
+"text": "일요일은 일요일 영업시간부터 까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"13d2f17837b8": {
+"text": "일요일은 일요일 영업시간부터 까지 해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"67f3754785cc": {
+"text": "아, 그리고 쉬는 날이 언제예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"cbe6dad9b0f0": {
+"text": "아, 그리고 쉬는 날이 언제예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"f0b6019e5506": {
+"text": "네, 저녁에 가면 빵 할인도 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"7f1555afec57": {
+"text": "네, 저녁에 가면 빵 할인도 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"ecce6469f5a4": {
+"text": "네, 저녁 일곱 시부터 남은 빵을 할인해요. 그런데 그때는 빵이 많이 안 남을 수도 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"3a3fc3d1c4be": {
+"text": "네, 저녁 일곱 시부터 남은 빵을 할인해요. 그런데 그때는 빵이 많이 안 남을 수도 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6123df3973bd": {
+"text": "알겠어요. 감사합니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"9b4d595525b7": {
+"text": "알겠어요. 감사합니다.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d3d01812b724": {
+"text": "거기 소금… …있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"b491cd58a5b0": {
+"text": "거기 소금… …있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"444f5e1b884e": {
+"text": "소금빵이요. 지금 소금빵 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"dc6fc5b5cfff": {
+"text": "소금빵이요. 지금 소금빵 있어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"5762c90bd6e5": {
+"text": "잠시만요, 확인해 볼게요. 기본 소금빵은 다 팔렸는데요, 명란가득 소금빵은 두 개 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"655de7c5ecc8": {
+"text": "잠시만요, 확인해 볼게요. 기본 소금빵은 다 팔렸는데요, 명란가득 소금빵은 두 개 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"1abda58124be": {
+"text": "명란은 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"30b7d2f37882": {
+"text": "명란은 얼마예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6f15eef969bc": {
+"text": "하나에 육천삼백 원이에요. 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"af64c0a64853": {
+"text": "하나에 육천삼백 원이에요. 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6aa9f6975f43": {
+"text": "네, 두 개 다 빼 주세요. 지금 갈게요. 근데 거기 위치가 정확히 어디예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"87f0e07a9ec1": {
+"text": "네, 두 개 다 빼 주세요. 지금 갈게요. 근데 거기 위치가 정확히 어디예요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"d79a0db902ad": {
+"text": "저희는 주소·찾아오는 길 안내 문구에 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e43cdafa06c7": {
+"text": "저희는 주소·찾아오는 길 안내 문구에 있어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c700edc90579": {
+"text": "주차돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c31a267458ac": {
+"text": "주차돼요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"eb736142c1d0": {
+"text": "주차는 제가 정확히 몰라서요. 확인해 보고 말씀드릴게요. 성함이랑 전화번호 알려 주시면 제가 다시 전화드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"576dca3e6ab1": {
+"text": "주차는 제가 정확히 몰라서요. 확인해 보고 말씀드릴게요. 성함이랑 전화번호 알려 주시면 제가 다시 전화드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c65c93016f8d": {
+"text": "김민지요. 010-0000-0000이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"25c209dfd9cb": {
+"text": "김민지요. 010-0000-0000이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0889ea2c2b14": {
+"text": "김민지 님, 명란가득 소금빵 두 개 빼 둘게요. 감사합니다. 들어가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5cd9dd6b9a74": {
+"text": "김민지 님, 명란가득 소금빵 두 개 빼 둘게요. 감사합니다. 들어가세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"f2fa42898000": {
+"text": "오늘 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"fdc9ee728915": {
+"text": "오늘 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a8a590adf71b": {
+"text": "소금빵은 다 팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"f7fe6d068adf": {
+"text": "소금빵은 다 팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e1215a713b83": {
+"text": "일곱 시부터 할인해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"37f134c2567b": {
+"text": "일곱 시부터 할인해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"abaf65c3dd6f": {
+"text": "까눌레 두 개, 휘낭시에 플레인 하나 빼 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e482d3eba3c8": {
+"text": "까눌레 두 개, 휘낭시에 플레인 하나 빼 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"113cc37a7fce": {
+"text": "팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1cccf3c6ed0d": {
+"text": "팔렸는데요, 버터떡은 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"09f4d97e06cc": {
+"text": "안 계시는데요, 메모 남겨 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1d8f905e5a80": {
+"text": "안 계시는데요, 메모 남겨 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7a5cca69b96b": {
+"text": "들리는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"29176dbaa4b6": {
+"text": "들리는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"2c511b7746ad": {
+"text": "저녁 일곱 시 부터 남은 빵을 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a861afb3c536": {
+"text": "저녁 일곱 시 부터 남은 빵을 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"99e8036c1576": {
+"text": "월요일 부터 금요일 학교에 가요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7d1e98b968ec": {
+"text": "월요일 부터 금요일 학교에 가요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7a9677eac837": {
+"text": "남았는데요, 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"f363b1e9cd50": {
+"text": "남았는데요, 따로 빼 둘까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"687077305409": {
+"text": "소금빵은 다 팔렸는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"05818952ddc1": {
+"text": "소금빵은 다 팔렸는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ce60bc9be79b": {
+"text": "일곱 시부터 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"e146e5b195d6": {
+"text": "일곱 시부터 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6f6f1452f7ce": {
+"text": "사장님이 안 계시는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e6009f5a537": {
+"text": "사장님이 안 계시는데요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"580088a20b86": {
+"text": "저녁 일곱 시부터 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"a2fad92ed41d": {
+"text": "저녁 일곱 시부터 할인해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"02e4afe4d0cb": {
+"text": "잔. 개",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"2be436426420": {
+"text": "잔. 개",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fa6bf910e9d1": {
+"text": "샷 추가",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"babe9372f196": {
+"text": "샷 추가",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"370547ba9400": {
+"text": "얼음 적게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7529e8c12881": {
+"text": "얼음 적게",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"30d9b0699935": {
+"text": "네, 얼음 적게 넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"360549a66ae9": {
+"text": "네, 얼음 적게 넣어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"fb8ebf33b0a3": {
+"text": "모두 ○○원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"892d70f878b1": {
+"text": "모두 ○○원입니다. 결제는 어떻게 하시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"677a73e82fc9": {
+"text": "주문하신 ○○ 나왔습니다. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1a22b552dde8": {
+"text": "주문하신 ○○ 나왔습니다. 맛있게 드세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"7fbd9374854a": {
+"text": "빵은 따로 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5e21563b7ed0": {
+"text": "빵은 따로 담아 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e4bda3cee3cf": {
+"text": "네, 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6b88de5bebb2": {
+"text": "네, 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"86302caafa1f": {
+"text": "제가 영수증 종이 바꿀까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6caae9e80c49": {
+"text": "제가 영수증 종이 바꿀까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8ea907365a28": {
+"text": "단 걸 안 좋아하시면 짭짤한 소금빵을 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5f94866928ac": {
+"text": "단 걸 안 좋아하시면 짭짤한 소금빵을 드셔 보세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"23e44816954b": {
+"text": "버터떡은 쫀득하고 고소해요. 오리지널이나 초코 중에서 고르세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b01035b1a032": {
+"text": "버터떡은 쫀득하고 고소해요. 오리지널이나 초코 중에서 고르세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8ca3d06bb7d4": {
+"text": "이건 어떤 빵이에요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"1bf1ba4092ac": {
+"text": "이건 어떤 빵이에요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"b5628b99daca": {
+"text": "앙버터 소금빵이에요. 팥하고 버터가 들어 있고, 짭짤하고 달콤해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"b4e014b9cae2": {
+"text": "앙버터 소금빵이에요. 팥하고 버터가 들어 있고, 짭짤하고 달콤해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"eadf8a7dae33": {
+"text": "그거 하나랑 바닐라라테 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0406346b8fbe": {
+"text": "그거 하나랑 바닐라라테 하나 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a8515305032c": {
+"text": "바닐라라테는 따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7c08cba47bf2": {
+"text": "바닐라라테는 따뜻한 걸로 드릴까요, 아이스로 드릴까요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"eec3531f346a": {
+"text": "아이스로요. 얼음은 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"3276093d026b": {
+"text": "아이스로요. 얼음은 조금만 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"6e6c8ff9eb18": {
+"text": "아이스 바닐라라테 한 잔, 앙버터 소금빵 하나, 포장 맞나요? 모두 만 삼백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"5fe2e39acdb3": {
+"text": "아이스 바닐라라테 한 잔, 앙버터 소금빵 하나, 포장 맞나요? 모두 만 삼백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"20f7dceedd7f": {
+"text": "적립됐습니다. 빵은 봉투에 따로 담아 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"dc74be3455b5": {
+"text": "적립됐습니다. 빵은 봉투에 따로 담아 드릴게요. 잠시만 기다려 주세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"14474b562fe0": {
+"text": "아이스 바닐라라테 나왔습니다. 맛있게 드세요!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"06e2d49cbc1a": {
+"text": "아이스 바닐라라테 나왔습니다. 맛있게 드세요!",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"562b08efa045": {
+"text": "따뜻한 카페라테 한 잔이요. 너는?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0e3127eac6f2": {
+"text": "따뜻한 카페라테 한 잔이요. 너는?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"59df49e7b38b": {
+"text": "저는 우유를 못 마셔요. 라테를 다른 우유로 할 수 있어요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"cb88ad5bb03a": {
+"text": "저는 우유를 못 마셔요. 라테를 다른 우유로 할 수 있어요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"db60b17583a7": {
+"text": "네, 아이스로 주세요. 그리고 선물할 건데, 선물세트 있어요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"c9e97636200b": {
+"text": "네, 아이스로 주세요. 그리고 선물할 건데, 선물세트 있어요?",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"85099f9d35e5": {
+"text": "네, 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"03fc8c581101": {
+"text": "네, 이쪽에 있어요. 도토리 선물세트는 만 칠천 원이고, 메이플피칸정과 선물세트는 만 팔천 원이에요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"840ebf154568": {
+"text": "도토리 선물세트로 할게요. 따로 담아 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"229d300151f8": {
+"text": "도토리 선물세트로 할게요. 따로 담아 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"a9e0f5edd7ff": {
+"text": "따뜻한 카페라테 한 잔, 아이스 오트라테 한 잔, 도토리 선물세트 하나 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1d1cf6e7ba54": {
+"text": "따뜻한 카페라테 한 잔, 아이스 오트라테 한 잔, 도토리 선물세트 하나 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"5fc620977b2a": {
+"text": "아, 제 라테에 샷 추가해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"d6553caedfd7": {
+"text": "아, 제 라테에 샷 추가해 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c9a32a17f302": {
+"text": "네, 샷 추가해 드릴게요. 칠백 원이 추가돼서 모두 이만 칠천이백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"26afd76f2751": {
+"text": "네, 샷 추가해 드릴게요. 칠백 원이 추가돼서 모두 이만 칠천이백 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"8fc0648d632c": {
+"text": "현금으로 할게요. 여기 삼만 원이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"e60d493061e4": {
+"text": "현금으로 할게요. 여기 삼만 원이요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"fe275e45b8ac": {
+"text": "삼만 원 받았습니다. 거스름돈 이천팔백 원입니다. 선물세트는 봉투에 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"4d22165aef29": {
+"text": "삼만 원 받았습니다. 거스름돈 이천팔백 원입니다. 선물세트는 봉투에 따로 담아 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"371ea82e8900": {
+"text": "뜨아 하나, 소금빵 두 개, 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c5ad27d03e61": {
+"text": "뜨아 하나, 소금빵 두 개, 가져갈게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"f80e56c362a7": {
+"text": "라테 오트로 바꾸고 샷 하나 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"b7ef55e7f875": {
+"text": "라테 오트로 바꾸고 샷 하나 넣어 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"2389fc1c9848": {
+"text": "영수증은 괜찮고요, 봉투는 따로 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"81252c13e2ab": {
+"text": "영수증은 괜찮고요, 봉투는 따로 주세요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"0b2c5a54b667": {
+"text": "바닐라라테 한 잔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"206e944719ff": {
+"text": "바닐라라테 한 잔 맞나요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"e834f32833f9": {
+"text": "까눌레예요. 겉은 바삭하고 속은 쫀득해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"77e661190330": {
+"text": "까눌레예요. 겉은 바삭하고 속은 쫀득해요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3ee57cac86b6": {
+"text": "샷 추가해 드릴까요? 칠백 원 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"6a267e81c8cc": {
+"text": "샷 추가해 드릴까요? 칠백 원 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"875413c37c5e": {
+"text": "모두 만 이천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"82f251159015": {
+"text": "모두 만 이천 원입니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"84b19bf0cfa0": {
+"text": "선물하시면 예쁘게 포장해 드릴게요. 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"dbbe8e8e130e": {
+"text": "선물하시면 예쁘게 포장해 드릴게요. 포장비 천오백 원이 추가돼요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"a096d793eb70": {
+"text": "감사합니다. 다음에 또 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"016aff420270": {
+"text": "감사합니다. 다음에 또 오세요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"4aa84cd60a27": {
+"text": "기사님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"610e41ab705d": {
+"text": "기사님",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3c481376deea": {
+"text": "사장님, 먹깨비 주문 들어왔어요. 카페라테 두 잔이랑 에그타르트 두 개예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"aa495cfd00b3": {
+"text": "사장님, 먹깨비 주문 들어왔어요. 카페라테 두 잔이랑 에그타르트 두 개예요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"83f849f0d0a4": {
+"text": "접수해요. 라테는 제가 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"ded9d57e1bce": {
+"text": "접수해요. 라테는 제가 할게요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"a696752d11de": {
+"text": "네, 접수했어요. 아, 사장님, 에그타르트가 하나밖에 없어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"96c45a501914": {
+"text": "네, 접수했어요. 아, 사장님, 에그타르트가 하나밖에 없어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"6c4515c23f14": {
+"text": "다음 판 10분 뒤에 나와요. 기사님 오시면 조금 기다려 달라고 해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"0ecf14fd752e": {
+"text": "다음 판 10분 뒤에 나와요. 기사님 오시면 조금 기다려 달라고 해요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"705ff29e5f6c": {
+"text": "저기요, 에그타르트 두 개 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"3cbdf8a27bc8": {
+"text": "저기요, 에그타르트 두 개 주세요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"129da0774f7c": {
+"text": "죄송해요, 지금 남은 하나는 배달 주문에 들어가는데요, 10분쯤 뒤에 새로 나올 거예요. 기다리시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"8192b68fec49": {
+"text": "죄송해요, 지금 남은 하나는 배달 주문에 들어가는데요, 10분쯤 뒤에 새로 나올 거예요. 기다리시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"3e151263a641": {
+"text": "10분이면 기다릴게요. 아메리카노도 하나 주세요. 따뜻한 걸로요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"fea992ae36eb": {
+"text": "10분이면 기다릴게요. 아메리카노도 하나 주세요. 따뜻한 걸로요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"f22a53454644": {
+"text": "네, 따뜻한 아메리카노 한 잔, 에그타르트 두 개, 모두 만 삼천 원입니다. 에그타르트는 나오면 자리로 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0debb0942e1d": {
+"text": "네, 따뜻한 아메리카노 한 잔, 에그타르트 두 개, 모두 만 삼천 원입니다. 에그타르트는 나오면 자리로 가져다드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"ae4a3ab9221d": {
+"text": "먹깨비 픽업이요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"80ae742d9821": {
+"text": "먹깨비 픽업이요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"10ffa0bd420e": {
+"text": "기사님, 죄송한데요, 에그타르트가 지금 오븐에 있어서요. 10분만 기다려 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"57ebfff10164": {
+"text": "기사님, 죄송한데요, 에그타르트가 지금 오븐에 있어서요. 10분만 기다려 주시겠어요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dd753af7dcc1": {
+"text": "10분이요? 다른 거 먼저 갔다 올게요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"11b1f3adbd82": {
+"text": "10분이요? 다른 거 먼저 갔다 올게요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"b387e27d02ca": {
+"text": "네, 기다리게 해서 죄송합니다. 다 준비해 둘게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"497d938cfea6": {
+"text": "네, 기다리게 해서 죄송합니다. 다 준비해 둘게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"212592560260": {
+"text": "지금 가면 빵 할인해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"585ae7112aa2": {
+"text": "지금 가면 빵 할인해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"057a71b25bf4": {
+"text": "네, 저녁 일곱 시부터 남은 빵을 할인해요. 지금은 스콘이랑 휘낭시에가 조금 남았는데요, 소금빵은 다 팔렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"301c2e25a5a0": {
+"text": "네, 저녁 일곱 시부터 남은 빵을 할인해요. 지금은 스콘이랑 휘낭시에가 조금 남았는데요, 소금빵은 다 팔렸어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"dc450d06031d": {
+"text": "그럼 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"6463d987e447": {
+"text": "그럼 몇 시까지 해요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"c88eab6da25b": {
+"text": "리나 씨, 아까 그 테이블 손님이 오트라테 시켰는데 그냥 라테 나갔대요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"043bb8f72392": {
+"text": "리나 씨, 아까 그 테이블 손님이 오트라테 시켰는데 그냥 라테 나갔대요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"9ad1ba8c1287": {
+"text": "아, 제가 헷갈렸어요. 손님, 메뉴를 잘못 드려서 정말 죄송합니다. 오트라테로 바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"ac2a913a2ba1": {
+"text": "아, 제가 헷갈렸어요. 손님, 메뉴를 잘못 드려서 정말 죄송합니다. 오트라테로 바로 다시 만들어 드릴게요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"772dfc9c2a97": {
+"text": "사장님, 잠깐 여쭤봐도 돼요? 남은 휘낭시에는 버려야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"25ad1959ae07": {
+"text": "사장님, 잠깐 여쭤봐도 돼요? 남은 휘낭시에는 버려야 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"0cba4af8a81c": {
+"text": "아니요, 버리면 안 돼요. 포장해서 냉장고에 넣어요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"6866300ad0d6": {
+"text": "아니요, 버리면 안 돼요. 포장해서 냉장고에 넣어요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"a243ad29b24f": {
+"text": "네. 포장하고 나서 냉장고에 넣을게요. 사장님, 테이블 다 닦았어요. 세척기 돌렸어요. 오트 우유가 하나 남아서 내일 부족할 것 같아요. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"1bf3681a40ba": {
+"text": "네. 포장하고 나서 냉장고에 넣을게요. 사장님, 테이블 다 닦았어요. 세척기 돌렸어요. 오트 우유가 하나 남아서 내일 부족할 것 같아요. 확인 부탁드려요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"b4fceea8e105": {
+"text": "수고했어요. 내일 아침에 사 올게요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "+0%"
+},
+"fc3340e6770d": {
+"text": "수고했어요. 내일 아침에 사 올게요.",
+"voice": "ko-KR-HyunsuMultilingualNeural",
+"rate": "-30%"
+},
+"ff8bea98d471": {
+"text": "네, 오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"41cf40b4e221": {
+"text": "네, 오늘 수고하셨습니다.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"525e416fffb8": {
+"text": "이거 제가 시킨 거 아닌데요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"c93c377a73fb": {
+"text": "이거 제가 시킨 거 아닌데요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"436373d5f8af": {
+"text": "휘낭시에 없어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"4ab9d68fce4b": {
+"text": "휘낭시에 없어요?",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"e096bec70170": {
+"text": "버터떡 초코 하나, 오리지널 하나, 까눌레 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "+0%"
+},
+"cdbb70bc0d6a": {
+"text": "버터떡 초코 하나, 오리지널 하나, 까눌레 하나요.",
+"voice": "ko-KR-InJoonNeural",
+"rate": "-30%"
+},
+"64ed65e5438b": {
+"text": "열어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"cbe3690c46e4": {
+"text": "열어도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"df355cf03310": {
+"text": "팔렸는데요, 휘낭시에는 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"0089991027b3": {
+"text": "팔렸는데요, 휘낭시에는 남았어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"25fcc9c0430e": {
+"text": "기사님, 먹깨비 주문 나왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"fd57b3b27123": {
+"text": "기사님, 먹깨비 주문 나왔어요.",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+},
+"c5840eed5768": {
+"text": "창고에서 컵 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "+0%"
+},
+"7461b97494b9": {
+"text": "창고에서 컵 가져와도 돼요?",
+"voice": "ko-KR-SunHiNeural",
+"rate": "-30%"
+}
+}
